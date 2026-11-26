@@ -6,7 +6,6 @@
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-v4-38bdf8.svg)](https://tailwindcss.com/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.15%20CPU-orange.svg)](https://pytorch.org/)
 [![FAISS](https://img.shields.io/badge/FAISS-CPU%20IndexFlatIP-purple.svg)](https://github.com/facebookresearch/faiss)
-[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 > **BugSage AI** is an enterprise-grade defect intelligence platform that pairs deep sentence transformers, high-speed FAISS vector search, and a supervised duplicate reranker with a Retrieval-Augmented Generation (RAG) **AI Bug Doctor** to automate bug triage, prevent duplicate reporting, and surface verified historical patches with zero hallucination.
 
