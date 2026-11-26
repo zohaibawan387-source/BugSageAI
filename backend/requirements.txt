@@ -1,0 +1,20 @@
+# API server and configuration
+fastapi[standard]
+pydantic-settings
+python-dotenv
+
+# Database and authentication
+pymongo
+mongomock
+PyJWT
+
+# CSV handling and ML inference
+pandas
+numpy
+scikit-learn
+joblib
+faiss-cpu
+sentence-transformers
+
+# Optional DeBERTa training script dependencies
+transformers

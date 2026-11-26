@@ -1,0 +1,57 @@
+version: '3.8'
+
+services:
+  mongodb:
+    image: mongo:6.0
+    container_name: bugsage-mongodb
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongodb_data:/data/db
+    networks:
+      - bugsage-net
+
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: bugsage-backend
+    restart: unless-stopped
+    environment:
+      - HOST=0.0.0.0
+      - PORT=8000
+      - MONGODB_URI=mongodb://mongodb:27017/bugsage
+      - DATABASE_NAME=bugsage
+      - SECRET_KEY=production-bugsage-ai-jwt-secret-key-32chars
+      - FAISS_INDEX_PATH=/app/ml/models/faiss_index.bin
+      - METADATA_PATH=/app/ml/models/corpus_metadata.json
+      - DUPLICATE_MODEL_PATH=/app/ml/models/duplicate_classifier.joblib
+      - SEVERITY_MODEL_PATH=/app/ml/models/severity_dense_model.joblib
+      - TRANSFORMER_MODEL_PATH=/app/ml/models/all-MiniLM-L6-v2
+    ports:
+      - "8000:8000"
+    depends_on:
+      - mongodb
+    networks:
+      - bugsage-net
+
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    container_name: bugsage-frontend
+    restart: unless-stopped
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+    networks:
+      - bugsage-net
+
+volumes:
+  mongodb_data:
+
+networks:
+  bugsage-net:
+    driver: bridge

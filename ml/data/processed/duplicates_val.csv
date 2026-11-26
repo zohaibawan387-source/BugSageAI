@@ -1,0 +1,1084 @@
+id1,id2,text1,text2,label
+58433,40179,RemoteIpValve not activated on redirect from mapping,seems that mod_proxy does not handle correctly http 205 return code,0
+24588,36557,NullPointerException from ProxyDirContext,mod_ssl causes child process to crash on Win32,0
+3988,47232,NullPointerException in TC 3.3-b1,latest character of any Type1 font always rendered with zero width,0
+24970,25109,charset appended to content-type even if not text/*,"Tomcat 4.1.29 changes the content type set by the user by appending an charset, even though no charset has been specified.",1
+59734,23862,Named range creation & lookup are linear in the number of ranges,Cannot use overriden TestCase.getName() method in <junit> task,0
+43588,44505,Tomcat uses hardcoded 127.0.0.1 for localhost,socket bindexception in tomcat 6 on pure ipv6 solaris,1
+51661,55956,"Add support for INVOKEDYNAMIC and MethodHandles, et. al.",Regarding Tomcat Manager Application Status,0
+31576,37560,Remove code now in ManagerBase from DeltaManager,Does not handle embedded xml correctly,0
+26938,35502,Interrupted Installation,msi won't start installing apach 2.0.54 http server,1
+59067,58983,"JMeter fails to iterate over Controllers that are children of a TransactionController having ""Generate parent sample"" checked after an assertion error occurs on a Thread Group with ""Start Next Thread Loop""",If Controller does not work properly when Transaction Controller generates parent sample,1
+8867,9490,exports.c generation fails when using a symlink to the source,exports.c does not build on make install,1
+45196,44754,Apache 2.2.8 segfaults when trying to connect to a LDAP server,AuthnProviderAlias - Apache Crashes,1
+11020,36730,APXS only recognise tests made by ./configure,"""Deny from all"" does not block anyone. [apache v. 2.0.54-r31; Gentoo Linux]",0
+40257,9636,tomcat 5.0.28 to 5.5.17 upgrade - Tomcat Manager Context Deployment does not work,Apache crash with mssql_fetch_array (PHP 4.2.1),0
+59302,60162,Add support for reading VBA projects in HSLF,VBAMacroReader misses macro in one test ppt,1
+264,462,"mod_jk gets in an infinite loop when client does not send ""content-length"" # of bytes to server BugRat Report#468",Thread in jk_ajp12_worker.c spins in infinite loop BugRat Report#786,1
+34339,36045,commons-modeler.jar file missing from admin package,DASL sorting moved into Lucene for better performance,0
+15790,18690,JkCoyoteHandler Unable to process X509 Certificate from Apache 2.0.43/mod_jk,Certificate convertion failed,1
+34319,47281,StoreBase.processExpires() is very inefficient,Efficiency of the JDBCStore,1
+25798,27508,Locator.java can't find tools.jar if jre installation is in uppercase-letters,Unable to locate tools.jar. Expected to find it in...,1
+35866,34924,JUnit task should show which test case failed,SummaryJUnitResultFormatter does not print the test case name,1
+28988,35698,windows nt service fails to start: [2004-05-14 12:45:19] [364 javajni.c] [error] Unsuported JNI version 65537,[363 javajni.c] [error] Unsuported JNI version 65537,1
+8978,59347,security problem with xerces-2_0_1,Authentication fails with 500 Server Error,0
+43428,34116,Resource Framework: Reading attributes of a resource,Example XML syntax for Ant manual + matching XSLs,0
+60004,58217,Provide configuration option for encoding behaviour of RequestDispatcher,"support alpha channel on solid colors (fill, line, text)",0
+8325,16089,McAfee firewall: operation attempted on something not a socket. winnt_accept: AcceptEx failed,[error] (730038)An operation was attempted on something that is not a socket. : winnt_accept: AcceptEx failed. Attempting to recover.,1
+36903,60639,ANT Java Task hangs or causes other processes to hang,Apache Http - Getting Duplicate Cache-Control in my Response Headers,0
+38312,15113,servlet-api.5.0.28.jar in classpath creates problems,Child Segmentation Fault when Mod_Cache receive a 302 ok response,0
+55869,55870,createToc - detecting Page,createToc - detecting Page,1
+19849,23533,If the mod_cgid daemon process dies it is never restarted,No such process: cgid daemon is gone; is Apache terminating?,1
+3534,5549,"FileUpload doesn't work with Apache, mod_webapp and tomcat 4.0 RC1",Binary file upload through mod_webapp fails,1
+3105,38213,DailyRollingFileAppender not working correctly on NT,Segmentation Fault with multiple #include's,0
+24283,59191,Wrong result in request.getPathInfo() using 2-byte Unicode characters,Secure wss connections do not support SNI,0
+50593,36673,[PATCH] Add type safety to collections in fop.area package (e.a.),can't delete detasource,0
+11489,12474,Scanning JAR files in WEB-INF/lib without temp directory,Exception processing jar in Struts war,1
+44463,28460,GUI deploy in manager webapp fails due to missing common-io dependency,apr_thread_join fails if the thread is already terminated,0
+32932,47962,unable to use datasource defined in [context].xml in tomcat 5.5,Fix string literal bugs and inefficient object creation,0
+32998,34829,Error in communication between Apache and Tomcat through AJP,IOException in InputBuffer when reading xml from post,0
+42263,42715,"Built-in properties ${ant.version}, ${ant.core.lib} unset after <*ant* inheritall=false>",ant.version property lost in imported build scripts,1
+48084,25228,Erasing HTTPD library global variables before reinitialize server,some autogen'd docs not handled properly re: CDATA (was subant.html...),0
+1111,39946,Memory leak in Xaan1,NoClassDefFoundError when timeout set and junit.jar loaded via <classpath>,0
+51861,46178,Improve HTTP Request GUI to better show parameters without name (GWT RPC requests for example),Ask newline feature for request parameter value,1
+56410,56566,Apache 2.4.9 breaks existing installation after upgrading from 2.4.7 when using OpenSSL < 0.9.8h without specifying an SSLCertificateChainFile,"Spurious ""Failed to configure CA certificate chain!"" errors",1
+28228,8722,<classloader> task,allow setting class path for optional tasks via build file,1
+41313,13843,A couple of debug enhancements for PropertySetter,Jasper locks big files at runtime,0
+19441,16136,cache ignores no-cache request directive,Cache-Control: min-fresh is ignored,1
+58176,33680,Apache threads restarts very frequently,"Having a user defined ""SecurityManager"" class renders JasperException with reason ""cannot be resolved"" in JSPs.",0
+8387,55933,Invoking CGI script causes a console window to open,tomcat hangs when try to request wsdl defination from jax-ws,0
+8069,9163,"If the ""update"" option is set on the JAR task, the target jar will be updated even if an update is not required",Jar task always updates,1
+43931,51148,OpenSSL autoconfig support for mod_ssl,XWPFDocument.removeBodyElement(int pos) error,0
+4564,5580,request.getRemoteAddr() and AccesLog not working,request.getRemoteAddr() and getRemoteHost() invalid,1
+21724,386,references are not passed by antcall,SIGSEGV 11 on launch of Tomcat 3.2.1 with JDK 1.3 BugRat Report#679,0
+2499,14225,[PATCH] A timeout failure does not generate any xml output,JUnit task creates empty result files if test times out,1
+32933,49204,Access to TextSelectionManager,mysql_close crashes worker,0
+49083,17101,collapse '/..' in redirect URLs,ant.bat mangles command line arguments,0
+44042,44228,Regression in Cookie Manager,Threads are using same session ID.,1
+59423,1669,"amend ""No LoginModules configured for ..."" with hints what happened from a tomcat point of view","Logging 200,000 events in rapid sequence causes AsyncAppender to deadlock.",0
+54857,60614,format warning,please document how to use JNDI datasource in server.xml with GlobalNamingResources (after CVE-2016-6797),0
+15112,29961,mod_dir does not allow reverse proxied index pages.,DirectoryIndex'es fail to get proxied.,1
+48896,22672,bootstrap.bat removes tools.jar from ant classpath - cannot build on windows,CGI's launched via suexec sent stderr to default error_log instead of virtual server error_log,0
+45916,43173,Depend task may remove (inner) classes without source files,Logging documentation says to put logging.properties in common/classes,0
+36726,48190,"Activate ""ctrl F"" shortcut to search a text in the View Results Tree Listener","Enh. Req.: Add simple text search feature to the View Results Tree, Response data tab.",1
+39300,39301,Classpath with '\' as last character breaks the Launcher when using ant.bat,Classpath with '\' as last character breaks the Launcher when using ant.bat,1
+12408,9715,"<Resources cached=""false""/> Causes Exceptions","<Context ... cached=""false""/> appears to still cache",1
+51851,56172,Error in apr_atomic_xchgptr,AjpNioProtocol sometimes corrupts (ignores) the request body,0
+17343,29555,no access with SHA passwords generated with htpasswd,SHA auth doesn't work with apache 2.0.49,1
+34124,34125,<iterate> task suggestion,<iterate> task suggestion,1
+44245,1112,ConcurrentModificationException in tomcat 5.5 cluster,Jdk12Interceptor sets wrong ContextClassLoader,0
+30559,5706,"Feature Request: ""apxs -q DATADIR""",Redirect to default host,0
+45959,47039,SSI include ignores SymlinkIfOwnerMatch directive,FollowSymlinks / SymlinksIfOwnerMatch doesn't work with server side includes,1
+50281,24645,When add a new image in a sheet with image corrupts the file,Problem with the national characters,0
+9729,32971,httpd -V gives TYPES_CONFIG_FILE instead of AP_TYPES_CONFIG_FILE,Complex Formula (IF and NORMSINV) giving #VALUE!,0
+57767,58623,Websocket client proprietary configuration,WebSocket client should handle 302 redirect,1
+8214,8274,make fails on Solaris 9 with gcc (atomic/solaris_sparc/*.o not found),unable to compile on solaris8 sparc (atomics),1
+22965,48567,[PATCH] Tidy up conf/web.xml,Implementation of support for double-byte fonts by AFP renderer.,0
+14498,15204,DB4 is not correctly detected,Problem compiling apache 2.0.43,1
+9989,10075,"patch: htpasswd bug (""-n and -c conflicts"" although I didn't give -n)",htpasswd: -c and -n options conflict,1
+23788,26451,JSPC webinc does not generate an XML file,URL.openConnection() returns sun class with JDK 1.4.2_03,0
+5273,11582,Mail task throws IndexOutOfBoundsException on send QUIT,cvschangelog-Problem with 24h-display,0
+44652,52213,[PATCH] Patch for Better handling of Pictures (Fixes Bug #44603),"Field ""org.apache.catalina.tribes.transport.bio.util.FastQueue.enabled"" should be volatile.",0
+50280,21806,apache coredumps under load,java.lang.ArrayIndexOutOfBoundsException when running FOP,0
+49837,50524,Regression: soft hyphen character gives IllegalArgumentException,fop 1.0 crashed with input that worked with 0.95,1
+12218,44903,GetAttribute returns Null,apr_gethostbyname incorrectly uses htons to convert port number,0
+18667,21942,javah module no longer works with Java 1.4.2,The Javah optional task throws an exception for JDK 1.4.2,1
+39526,11307,ArrayIndexOutOfBoundsException opening Word document,Deadlock in ClassLoader,0
+38322,28909,Misleading error message on authz failure,ajpGetReply recoverable error 120000,0
+46124,44439,"AnimationEngine.removeAnimation doesn't clean up the ""animation sandwich"" correctly.",Quick Successive User-Triggered Animations Cause Batik to Hang,1
+48224,51958,can't catch 403,mod_ssl documentation is confusing re. SSLCipherSuite Directive,0
+18413,38835,File name too long,HttpServletRequest.readLine() doesn't block and returns null immediately,0
+51733,35102,SyncTimer is messed up if you a interrupt a test plan,RemoveOutputFilter misnamed,0
+46006,15337,javadoc,ArrayIndexOutOfBoundException thrown when bad JSP provided to Jasper parser,0
+35292,17722,ap_lingering_close does not linger up to MAX_SECS_TO_LINGER,413 errors not returned to browser - also fails to server errordocument if present,1
+55559,39111,UserDatabaseRealm enhacement: may use local JNDI,Potential bug brought by mmapfile (mod_file_cache),0
+35894,34217,Tomcat does not start with security enabled,RFE: getLength on StyleMap,0
+5161,26307,Problem with object model and pattern sets with id's,Stopping service Tomcat-Standalone,0
+43737,29040,Doesn't have full support for IPV6,Replace InetAddressUtil with external functionality,1
+46254,52265,"InstructionFactory, design issue, createDUP returns static reference",Code:Transient fields not set by deserialization,0
+25838,25839,tomcat-jk.jar is missing all ajp classess,tomcat-jk.jar is missing all ajp classess,1
+44135,60229,mod_setenvif doc improvements,Add a new metric : sent_bytes,0
+4369,34174,xmlns: attributes disallowed making Ant uncompliant with XML,Trash : org.apache.cocoon.ResourceNotFoundException,0
+58260,58005,Formatting Fails after 32768 Rows. Works again after 65538,Amount of CellStyles is still limited to 32K,1
+60130,32433,"[PATCH] DGET function, correct behavior with empty target cell",Additional clarification for tomcat installation,0
+9890,11902,tstamp task does not work like in ANT version 1.4,fopDriver.getResults().getPageCount() returns wrong page count,0
+40455,60602,ReaderInputStream handling character sets having preamples incorrect;ly,"XPath Extractor : Add Match No. to allow extraction randomly, by index or all matches",0
+32389,46556,ajp13 interface stops responding,"Apache2 ignores <!--#config timefmt=""fmt string"" -->",0
+40333,40332,need to use jsch-0.1.28,need to use jsch-0.1.28,1
+53138,53331,Not able to download a file size of 740KB using NIO connector in tomcat version 7.0.27. But with the same configuration I was able to download that in tomcat 7.0.26.,Broken http response for 200k+ static files,1
+19054,57859,Problem during saving excel file with macros,"APIs are inaccessible in SoapUI, after migrating to 8.0.21 from 8.0.14",0
+10314,45391,Bug with viewport size when using units?,Line dimensions are not proper when read from a PPT,0
+13310,3204,[PATCH] javadoc build errors & warnings,basic link mouse sensitive area wrongly positioned,0
+45842,59106,FOP_OPTS is not used by fop.bat and fop.cmd,[PATCH] WorkdayFunction does not read correctly the area with holidays to calculate work days,0
+40871,54770,JJTree task doesn't support the new JJTree NODE_EXTENDS option,Add jarsToScan properties to counteract jarsToSkip exclusions; support per-web-app properties; port to Tomcat 7,0
+28535,19796,Internal server error through AllowOverride + .htaccess,Would be nice to have RelativeTimeDateFormat available in PatternLayout,0
+43384,36227,using semaphores in jmeter (block critical regions),Non-Threadsafe Controller,1
+23344,60291,catalina.properties don't allow to add one jar file,Add ability to add comments/remarks to Dashboard Report,0
+8214,7839,make fails on Solaris 9 with gcc (atomic/solaris_sparc/*.o not found),"failure to compile under solaris 8, gcc 2.95.3",1
+2904,60039,tomcat/bin/antRun has carriage after in #!/bin/sh,Provide a switch to disable sending exception stacktrace to client,0
+56413,41389,can not restart httpd on centos 5.10 64bit,Rtf numbered lists without numbers,0
+50607,50384,Submitting patches for two new function implementations(CLEAN and ADDRESS).,Some formulas/macros are giving #VALUE! error on Excel file(.XLS).,1
+8415,10497,set:param/dateParam for null is not portable,Provide native2ascii as a FilterReader,0
+19491,23425,Jasper pooling option creates invalid java file,Invalid scoping of variables exported from TEI classes,1
+3811,9258,JAR task breaks Manifest.mf file,MANIFEST.MF line-break incorrect on 'Class-Path:',1
+32789,48184,[PATCH] Arabic Shaping not Supported by FOP,Arabic characters are not joined on the generated PDF,1
+8325,23206,McAfee firewall: operation attempted on something not a socket. winnt_accept: AcceptEx failed,Apache 2.x incompatible with McAfee 7.0,1
+43777,29014,Wrong encoding of <href> element in response,PNG assets are not accepted as images,0
+49287,49712,xslt task in ant.jar (XSLTProcess.java) depends on TraxLiaison in ant-nodeps.jar,java.lang.NoClassDefFoundError: org/apache/tools/ant/taskdefs/optional/TraXLiaison,1
+19512,58943,"AllowOverride doesn't work in <Location>, but there's no error",Create a Better Think Time experience,0
+10225,17572,ANT Tasks Error Situation,"Tomcat manager Ant tasks should support ""failonerror"" attribute",1
+144,145,JSP file names have 'null' appended to them when defined in web.xml BugRat Report#164,Update to JSP file names have 'null' appended to them when defined in web.xml BugRat Report#165,1
+59609,55185,JSONPathPostProcessor not evaluating correctly,ISNUMBER function doesn't work in if statement,0
+18871,7863,Something Wierd,I have a problem when running Tomcat with IIS,0
+5226,5227,Strange tomcat behavior,Strange tomcat behavior,1
+43614,43582,XML report should include properties,Write log messages from test to AntUnit's log,0
+21696,31531,jasper compile error with overloaded tag attribute and empty attribute value.,handleSetProperty throws IllegalArgumentException for no reason ...,1
+38149,38153,Add Filename To A Few Errors In dav_method_put,Add Filename To A Few Errors In dav_method_put,1
+43348,30903,add FileProvider interface for file providing resources,lock owner not read from HTTP result because value is CDATA,0
+19034,22716,InvalidClassException in StoreBase.java,NotSerializableException not caught by PersistentManager,1
+2149,727,org.apache.tomcat.request.JDBCRealm,Tomcat loses the connection to the database where the user are stored,1
+16780,25047,copy with <filterset> corrupts binary files,Copy task corrupts images when filterset is defined.,1
+33966,34785,Java 1.5 Gives File Not Found Errors,Lenya Tutorial: java.io.FileNotFoundException on Create new Doc,1
+53929,56434,"RewriteRule of ""^$"" broke between 2.2.21 and 2.4.2","Rewrite rule for root / matches, but end flag is ignored (subreq for index files still proceeds)",1
+4100,35221,"System language settings and ""BUILD FAILED"": the <javac> task doesn't support ""includes"" attribute",Doco: Build fails due to invalid ldap_authentication.xml,0
+12428,13152,request.getUserPrincipal(): Misinterpretation of specification?,Get task with verbose option does not flush output during download.,0
+20374,45355,add way to put additional directories in shared classloader,ab text and html output jumbo unification,0
+22260,39361,two problems with grayscale images,Lighten images under a object in group,1
+36319,36348,broken link to DBCP configuration reference,Broken link to DBCP Javadoc,1
+25234,25600,HttpSessionListener called twice on session expiration,sessionDestroyed method (in HttpSessionListener) is being called twice,1
+5446,8590,Can't change webapp class loader (bug #5391 revisited :),"WebappLoader doesn't honor ""loaderClass"" attribute from server.xml",1
+22508,11036,Error in running Tag Files in Tomcat5.0.7 after removing JSPC generated mapping,Regarding Release of POI version 2.0,0
+5969,19179,Is SMTP authorization possible for MailLogger ??,enhancement to mail / email task to support smtp auth,1
+22541,22542,ReplaceRegExp task updates modified time of directory,ReplaceRegExp task updates modified time of directory,1
+45367,48405,"when maxRowNum is 0 , HSSFSheet#removeRow() does not work",Implement a color conversion utility,0
+53988,46932,Missing FCGIWrapper script should not be a critical error,Alias given in select statement is not used as column header in response data for a JDBC request,0
+37219,10547,keep.together.within-page=always is not working,1.3.26 service requires read permission on directory above docroot,0
+347,53693,Error 500 is returned BugRat Report#623,mod_fcgid performance suffers under increase in request concurrency,0
+7391,12187,Accessing the Nullable Property for ColumnMetaData Causes an Exception,Standard config with perchild; Apache is blocked,0
+56973,44788,"Use Sxssf write a xlsx file, but xssfReader read it Nothing",Container parent property availability,0
+26784,39725,Database Schema may not allow unicode in URIs,"page-position=""last"" and spans doesn't output all the content",0
+52755,52780,mod_filter segfaults,Some memory buglets in AddOutputFilterByType in 2.4.1,1
+41732,58482,error log - No client logged for error,"Program terminated with signal SIGSEGV, Segmentation fault.",0
+55073,60405,wasted work in ValidateVisitor.isExpression(),AIOOBE: -32725 when loading an Excel file that includes some Excel 4.0 macros,0
+58192,55793,ImageIO based applications fail to deploy in Tomcat 8.0.24 (worked in 8.0.23),DTrace/SystemTap support,0
+28767,28768,Problems with german umlauts by using jmeters http-proxy,Problems with german umlauts by using jmeter http-proxy server,1
+54910,17424,Format %{Foobar}o cannot be used to log Date and Server reply headers,pvcs (optional task),0
+7932,12284,BSoD Attemping to Terminate Apache with ZoneAlarm Installed,Stopping Apache service crashes computer,1
+3205,48939,Taskdef does not warn about task name clashes,Add ability to force workers into PROXY_WORKER_IN_ERROR when configured statuses are found,0
+18945,29344,subversion,support for subversion (SVN),1
+4037,4951,Host aliasing doesn't work,Alias on host not work,1
+19164,17072,Internal redirect changes GET request method to POST,No validation of <Realm> attributes,0
+49453,50300,Ant get task does not interact well with transparent proxies,Add support to gzip encoding to Get task,1
+27923,28223,JspC fails to compile with Tomcat Jasper 5.0,jspc task fails in Tomcat 5 due to new command syntax,1
+14990,34205,2.0.43 dumps core when reading config,Unable to set Encoding Type of log file,0
+40818,59976,apr_file_mktemp returns OS Error codes for File Exists,View Results Tree : Text renderer : it should be possible to search in Sampler Result and Request tabs,0
+34706,11615,"typo in last ""available"" example",Loglevel is ignored on windows,0
+29091,29836,Non-ascii characters are not handled correctly...,Problems with EBCDIC host,1
+29060,49496,synchronized block too small in method createSession class session/ManagerBase.java,Password (getpass()) truncation issue on HP-UX in apr-0.9.18 (till 1.4.2),0
+11844,46792,Interleave Controller inside Loop Controller fools loop counter,NullPointerException in org.apache.catalina.connector,0
+14492,14967,PageContext.include doesn't work if a part of path is a number,Servet dies when very long request headers are encountered,0
+57468,54241,Add .gitkeep files to make it easier for git users to compile,NPE in BodyContentImpl,0
+51309,43921,Patch to better stop support with CATALINA_PID,JavaEnvUtils.getJreExecutable() returns wrong executable,0
+34742,12039,downloads foobarred,SlideShow tool null pointer exception with one file name,0
+40061,44685,Published page retains authoring time footer,Base64 encoded value of cookie is not parsed correctly.,0
+57326,34076,AsyncContextImpl doesn't allow AsyncListener to re-register themselves when firing onStartAsync,overriding content.xml docBase with manager webapp deploy function fails with java.util.zip.ZipException if context.xml specifies war and manager specifies directory,0
+10755,12028,Ant 1.5's jar task fails to add new files when run multiple times,Zip is not updated when inserting a single file to an existing zip archive,1
+28777,57264,[patch] DefaultAccessController.java,Exec arg/line parser removes dash symbol from command line arguments,0
+14419,20810,"Implement SourceResolver, Image Resolver",Out of the box distribution with Jetty,0
+56317,50207,"While reading excel (.xls) numeric value ""0.002877"" and its multipes of 2 & 4 and division of 3 it shows 19 decimals insted of 6.",CometProcessor async timeout events are not being fired,0
+11651,39817,New added node in a tree should be preselected,Include File Failure for Parent|Top Relative References,0
+41724,60128,FTP task failed after connected to the server and throws null pointer exception,File left open in ZipPackage when InvalidFormatException are raised,0
+33166,43372,chainsaw.bat invocation appears to miss some UGLI classes,Document multiple extension behavior explicitly for each directive,0
+24192,42522,images (JPG exc) dont show corect,"Add ""if""/""unless"" attributes to <import/>",0
+13605,16499,Optional SSH Task?,Ant and Secure Shell,1
+3988,3985,NullPointerException in TC 3.3-b1,got NullPointerException,1
+10403,53638,The way in which property values are used can at times be very unintuitive,Problem with shortcuts to bugzilla in http://httpd.apache.org/bug_report.html,0
+347,14064,Error 500 is returned BugRat Report#623,Symbolic links broken,0
+46063,37847,MailLogger does not work correctly with SSL,Allow User To Optionally Specify Catalina Output File,0
+29941,47219,log files are not tested for availability on configtest,Apachectl configtest doesn't check if log directories are created and/or writeable,1
+44508,21736,Number format exception when reading boolean formula,not possible to modify response header when default_handler result a HTTP_NOT_MODIFIED,0
+18143,45215,Removing attribute using Element.removeAttributeNode doesn't not work for attribute in a namespace,Request reader returns length zero,0
+59335,42925,Report : Drop Response Time Per Sample Graph,Sendfile thread uses 100% cpu for long periods,0
+29688,30899,HostConfig NullPointerException,XML files in conf\catalina\localhost,1
+58743,60124,TableEditor could have its content not well saved (or loaded),Strange ClassCastException when try to save test plan with TestBean GUI and collection properties (TableEditor),1
+28725,39221,"Table of Contents gets mangled when (-noprint, -nocopy, ...) are used.",httpd / mod_jk / tomcat ErrorDocument 404 /servlet/xxx does not pass the missing document to tomcat,0
+39200,40224,XMLCipher-loadEncryptedKey() doesn't set the correct CarriedKeyName element.,System time crashes Apache @year 2038 (win32 only?),0
+96,44817,req.isSecure() returns false even for https BugRat Report#86,httpd fails to build with libtool-2.2.*,0
+20850,20851,POST is not defined in RFC 2068 and is not supported by the Servlet API,POST is not defined in RFC 2068 and is not supported by the Servlet API,1
+20505,39877,Scheduler in JMeter,Top/Bottom borders are missed when table spans more than 1 page,0
+57151,35907,[PATCH] Document CellRangeAddress,Java JVM crashes,0
+14877,15299,Coyote HTTP not using the port numbers I specify in server.xml,Coyote AJP Connector ignores port attribute in server.xml,1
+21289,37876,NullPointerException when storing many resources in one collection,Apache crashes after numerous proxy errors,0
+264,265,"mod_jk gets in an infinite loop when client does not send ""content-length"" # of bytes to server BugRat Report#468",mod_jk gets in an infinite loop when client does not send content-length # of bytes to server BugRat Report#469,1
+40358,40362,Apache won't restart once module is added,Apache won't restart once module is added,1
+42007,58574,Code clean up (apr_pcalloc),Apache error AH01630 (client denied) but working,0
+3045,4004,Javac needs assert enabler for JDK1.4,Support for JDK 1.4 javac -source parameter,1
+21737,21739,cgi process defunct,Apache 1.28 creates zombies on OpenBSD 3.2,1
+38245,19921,<sql> lacks any decent tests,Optional replace of properties in SQL task,1
+13392,13741,"When tag pooling is enabled, release() is not called on tag instances",TagSupport not release all attributes,1
+58177,30583,Mod Proxy forward trailers in http chunked request to backends,Cannot switch of tld scan for Embedded tomcat,0
+44770,44723,java.lang.RuntimeException: Couldn't instantiate the class for type with id 1036 on class class org.apache.poi.hslf.record.PPDrawing,java.lang.reflect.InvocationTargetException,1
+33898,35770,Apache .msi installs fail at ResolveServerName,Installation aborts: Internal Error 2735. ResolveServerName,1
+46236,47835,BigProjectLogger breaks basedir calculations,Percentages not working for provisional-distance-between-starts,0
+57431,18879,Enable custom context implementation when using embedded tomcat,problem with multiple buildnumber tasks,0
+22044,5082,style-task and undefined parameters,JAVA_HOME not defined correctly,0
+38673,7285,The Web Application classloader does not work as stated in the documentation,out of memory failure,0
+56503,59242,Ifdefine analysis and variable replacements are in wrong order,Trying to access variable when no needs,1
+59681,7166,Not Able to Login while Recording,Record Generator should be in a new package org.apache.poi.dev,0
+16391,44666,compressing logs using rotatelogs,sitemeta transformation in sitetree/sitemap.xmap causes error,0
+9150,35794,No check in FileAppender if parent-path exists,FileAppender to create necessary dirs in path to file.,1
+31265,32025,filename encoding patch,Czech characters critical,1
+54003,54002,[PATCH] FallbackResource cannot be disabled when it was enabled in a parent directory,[PATCH] FallbackResource cannot be disabled when it was enabled in a parent directory,1
+30333,27536,A junit task with forked jvm crash/core failure does not generate any xml output,"When System.exit() is called in a junit testcase, junit task cannot create a valid TEST-xxx.xml file, but a blank one",1
+45310,42239,aliaises >> aliases,ECDSA signature value interoperability patch.,0
+44011,44273,"Result tree : ""Response Data"" panel is empty on SOAP/XML-RPC sampler",Can't see anything on,1
+18669,34382,Ftp task,Loss of Location information for sequential task of macrodef,0
+55322,10038,Request New Feature : automatically create the .csv for mentioned database tables.,ab benchmaker hangs on 10K https URLs with keepalive,0
+50647,50732,Result is not shown,Make ProxyErrorOverride configurable per status code,0
+55022,57774,child pid 3123 exit signal Bus error (10) - Apache not responding,httpd.conf <IfModule proxy_html_module> content error,0
+21549,35167,mod_jk2 interference with other mods needs to be resolved,[Patch] Instantiator sourcesToCopy,0
+45557,45564,"The name of a document (docx, xlsx, or pptx) linked to a 2007 docx document is not extracted","poi-3.5-beta1-20080718.jar - The name of a document (docx, xlsx, or pptx) linked to a 2007 xlsx document is not extracted.",1
+52374,40409,Ant installation fails (library dependencies) - Suggestion to FIX included,"Apache 1.3.37 does not honour ""ServerTokens Prod""",0
+24270,55494,NoClassDefFoundError when running in security mode,JNDIRealm throws exception after timeout / Connection reset,0
+60273,45343,UnsupportedCharsetException in VBAMacroReader,apxs filters out ':' chars from environment variables,0
+13905,20626,lcp.bat does not handle muliple jars correctly,%ANT_HOME/bin/lcp.bat: incorrect logic,1
+6641,8923,Download of MS Office docs from protected areas fail with IE,writing to response.getOutputStream() over SSL doesn't work,1
+47423,5712,next to attribute granularity: offset,wlrun and wlstop tasks are no longer included in the optional.jar,0
+60255,55516,createDrawingPatriarch does not take next correct next drawing index number,createDrawingPatriarch does not take drawingml.chartshapes+xml into account for calculation of drawingNumber,1
+49816,49817,"Tomcat service goin down randomly with the following message ""SEVERE: All threads (200) are currently busy, waiting. Increase maxThreads (200) or check the servlet status""",Apache service random outage,1
+24884,2579,When the response is 304 Apache doesn't include cache headers,error at overwritten category.,0
+136,535,Infinite loop in PrefixManager.java BugRat Report#152,deadlock in connection handler,1
+44555,16353,com.apache.log4j.varia.NullAppender lack static accessor to static instance,The ant Compiles all files again,0
+57156,34872,haltonfailure and haltonerror are not working with JUnit 4 tests,Using get task with authentication causes ArrayIndexOutOfBoundsException,0
+34461,45638,"problems with core <java fork=""true""> task",Forked <java> makes consecutive inputhandler behaviour weird.,1
+5335,17441,Text with embedded CID fonts not retrievable from pdf,stripjavacomments strips too much,0
+55407,49959,"mod_SSL doesn't consider other vhosts with SNI, when their ServerName is identical",Apache 2.2.14 is not PCI compliant,0
+30962,37581,cvschangelog crashes with NullPointerException,NPE at java.util.Calendar.setTime(Calendar.java:902),1
+56443,30078,NullPointerException on HSSFRow.getLastRowNum(),bilddateien angeblich defekt,0
+13029,27442,Win32 mod_cgi failure with non-ASCII characters in env var,(22)Invalid argument: couldn't create child process using SSI to include cgi output,1
+46257,41982,Add zipgroupfileset-like resource collection,add zipgroupfileset-like support for Resources to Zip task,1
+52374,39833,Ant installation fails (library dependencies) - Suggestion to FIX included,process locks / pthread robust mutexes,0
+27371,36616,java.lang.ThreadDeath caused by log4j when reloading Tomcat app,log4j causes Tomcat redeploy to fail,1
+40947,41188,Stopping the server should not rely on passing a string to a port on localhost.,replace shutdown mechanism,1
+42383,33703,[search] Advanced search form,Ant 1.6.2 CLASSPATH broken under cygwin,0
+29368,59252,Replace xmlParserAPIs.jar with xml-apis.jar,Close workbook does not save file,0
+30407,34850,Externally rolled file problem,ExternallyRolledFileAppender JVM.Bind Issue for Subsequent Calls to PropertyConfigurator.configure,1
+4384,5356,Ant 1.4.1 javac task throws out of memory error building large project.,java.lang.OutOfMemoryError,1
+42650,17148,PooledParallelSender.sendMessage throws NullpointerException,SCRIPT_URI is missing port number for implied files from DirectoryIndex,0
+8325,23689,McAfee firewall: operation attempted on something not a socket. winnt_accept: AcceptEx failed,CPU goes to 100% on Start,1
+11270,40259,FileSet and DirSet break if the directory does not exist,FileSet should include an attribute to specify not found behavior,1
+51030,20644,Way to terminate CGI immediatly after closing connection,not able to validating with 1.3.1,0
+41090,46107,jsch-0.1.30 causes SCP task to hang,scp task does not finish inside sequential without using sftp,1
+28441,48927,HTTP 500 editing Context,Add EnhancedPatternLayout to log4j core,0
+44308,36860,[Patch] JMX component for managing Logger configurations,[jmx] Add ability to create a logger MBean for a new category,1
+31362,54565,"Start Catalina under JPDA debugger with ""-security"" option fails",Tomcat 7 changelog link fails,0
+19986,23611,Configuration works,"""New"" clears unsaved plan without prompting",0
+20462,28365,Potential fix in ssl_engine_init.c-->stopping or restarting Apache 2.0.46 under Windows causes a crash if a module logs in its cleanup routines,Mod_ssl crashes every time when stop apache.exe after browsing to a page,1
+50521,58341,Comment at top of sample main config file is wrong,[PATCH] Deal with a lot more edge cases in the D* functions,0
+41541,41540,"ORA-00600: internal error code, arguments: [12259], [], [], [], [], [], [], []","ORA-00600: internal error code, arguments: [12259], [], [], [], [], [], [], []",1
+23533,24219,No such process: cgid daemon is gone; is Apache terminating?,mod_deflate doesn't compress for IE with documented settings,0
+18150,22235,FTP-Task depends on NetComponents instead of Commons-Net,"Ant doesn't use apache distribution of net tasks - ftp, telnet",1
+6853,846,fixcrlf throwing java.io.exception: mark invalid,'SocketException: socket write error' after many requests,0
+55999,56249,Scroll bar on jms point-to-point sampler does not work when content exceeds display,Impossible to display more than 10 lines in XML Content of JMS Sampler in JMeter 2.11,1
+16498,8866,SSI Content-length calculated on first included (wrapped) cgi only,Signal handling in java task,0
+41599,41600,403 and 404 pages display pic twice when using absolute paths to imgs rather than relative,403 and 404 pages display pic twice when using absolute paths to imgs rather than relative,1
+5715,11197,response.setContentType() in Filter.doFilter not changed content type,Filters and JSP.3.2,1
+26977,27223,Request received is corrupt (SOMETIMES),Request received is corrupt (SOMETIMES),1
+53624,53627,sendRedirect doesn't work after a dispatch through the AsyncContext,Content-Type header not written after dispatch via AsyncContext,1
+6243,4480,NullPointerException when attribute flow-name is missing,problem with JRE?,0
+55068,43586,root permissions when writing to per vhosts errorlog (security),java.io.FileNotFoundException: /home/***/apache-ant-1.7.0/junitvmwatcher *** .properties,0
+31759,36828,default handler returns output filter apr_status_t value,mod_ssl fix 32699 makes apache return APR_ECONNRESET(104) as the HTTP error code,1
+29823,31381,'admin' app saves non-latin descriptions as garbage,password for connection pooling problem,1
+13599,9161,autoindex formating broken for multibyte sequences.,Wrong alignment in directory listing containing Russian (non-English) file names,1
+39023,42349,"o.a.l.RollingFileAppender, DailyRollingFileAppender and ExternallyRFA not compatible",DNS round robin solution using CNAME is against RFC,0
+44522,50587,Https doesn't work on APR+OpenSSL,User Defined Function Documentation/Example,0
+36956,4027,NullPointerException trying to place a page break,ContentHandler javadoc,0
+11668,10052,mod proxy & mod_rewite generate a invalid http response,mod_proxy inserts a blank new line int headers when used in conjunction with mod_rewrite and mod_jk,1
+22863,36145,Can't efficiently just rename a directory with the move task,config is compiling with debug flag,0
+25086,40209,OutOfMemory error leads to confusing error in XmlLogger,"with huge build files, ant crashes with a RuntimeException: Mismatch - popped element = task:ant finished target element = target:update",1
+60610,55978,Fix the FIXME,Initial call to onWritePossible() not made by container when using HTTP upgrade,0
+15680,22230,Wellcome file redirect loses session,welcome-page redirections don't preserve sessionid,1
+60287,60239,Report / Dashboard : Have a new Top5 Errors by sampler table in Dashboard,Report / Dashboard: add option to display error codes per request in statistic/errors sections.,1
+20544,20732,Error reading xml-rpc driver when using the system.xml configuration file,XindiceServlet.java fail to load xerces,1
+58813,59092,Incoming requests hang after a website using the ISAPI connector is restarted,Shutdown of ISAPI filter leads to infinite wait and hangs whole IIS,1
+27517,29342,"The pageEncoding attribute is not used, when charset value is set.",pageEncoding attribute is ignored under certain conditions,1
+20462,16375,Potential fix in ssl_engine_init.c-->stopping or restarting Apache 2.0.46 under Windows causes a crash if a module logs in its cleanup routines,apache crash on exit after 1 or more SSL requests,1
+41557,41782,build.xml uses a different (from the documentation) variable to enable proxying,"BUILDING.txt incorrectly refers to ""proxy.use"" but it should be ""useproxy""",1
+1688,51969,Document.importNode() rejects namespace,RewriteBase documentation,0
+39541,27901,<sql> output encoding support,[PATCH] TextCharIterator.remove() does not work properly,0
+14887,14886,Empty Makefile when building (./configure),Empty Makefile when building (./configure),1
+26575,28370,apache: SEGV when Including itself (recursive Include),recursive config file causes a crash,1
+46889,28816,Monitor thread busy is incorrect when server has more than one connector.,CGI programs will not detach unless STDERR is also closed,0
+50418,54244,post data lost,HTTP Connector SSL support section should give examples for sslEnabledProtocols and sslProtocol,0
+13144,10267,Scriplet comment breaks JSPs silently,Comments in scriptlets break subsequent sections,1
+46925,40218,Nested groups in JNDI realm with non-recursive implementation,JNDI realm - recursive group/role matching,1
+44109,78,Telnet Appender throws null pointers at log time when socket couldn't be opened,HttpSessionContext BugRat Report#41,0
+7195,7362,mod_proxy removes Set-cookie headers,proxy module doesn't allow accurate cookie cheking,1
+23396,30518,New optional task ejbclientjar added,Suport creation of client-view ejb-client.jar libraries,1
+16113,35650,removing then replacing a jsp page continues to give a 404,ApplicationDispatcher[] Servlet.service() jasper exception and 404 error,1
+30964,57402,Server crash on manual flush,Provide correlation ID between mod_jk log and access log,0
+39922,47266,Broken links in log4j docs,"FTP Request Sampler: allow specifying an FTP port, other than the default (21)",0
+58094,33250,"[7.0.63 RC] ""Null component Tomcat:type=Cache"" error messages in testsuite logs",Out of Memory Error while Stress Testing,0
+45088,47494,POI-HSLF changeTextInRichTextRun corrupts presentation,RichText change causes out of bounds exception,1
+42616,43704,fop bash script still broken under cygwin when current dir has spaces,fop -xsl stylesheet option cannot be used in 0.94,1
+32443,39442,mod_proxy will keep alive to streaming server after user shutdown connection,More usage of network bandwidth with Apache Proxy Server,1
+33724,31694,apache didn't get uri arguments (utf8 problem),wrong jar reference in testsuite build.xml,0
+749,1440,Class.getResource does not appear to work for java task,AntClassLoader incorrectly implements getResource().,1
+8065,31535,Integration in KAWA 5.0,Windows service.bat sets wrong JVM - server cannot compile JSPs,0
+47089,1390,XSSFWorkbook.createSheet(...) corrupts Excel file,"Error in build.xml, PropertySetterException.class not included in log4j-core.jar",0
+17035,30935,"JDK 1.4 works fine, but the doc says otherwise",Cannot avoid automatic comments on versions,0
+41826,41767,order directive: text and table disagree on no-match case,"order descriptions, examples and table don't match?",1
+40967,58303,IIS connector does not auto-detect threads in IIS process to size connection_pool,Clean up use of deprecated api from bouncycastle,0
+22331,33719,NullPointerException in ValueIndexer,doc bug: location of ant project,0
+20955,31944,Redirected http error generates wrong SERVER_PORT.,weblog does not initialize workflow correctly,0
+15278,20376,"[PATCH] mod_jk2 for IIS, Bugfix corrupted data ]",Internet Explorer 6.0 Duplicate Requests IE PLEASE HELP,1
+23865,29873,Cannot access admin webapp from a host other than 'localhost',crash in ldap cache function util_ald_create_cache,0
+59138,55362,checkThreadLocalMapForLeaks has false positives,"Apache httpd sends ""400 Bad Request"" to client due to IPvFuture (RFC 3986) format IP address Hostname Host Header",0
+45850,50666,Built in properties list needs 2 updates,JMS support for durable subscriptions,0
+30109,54800,Configure script of jk2 is not ready for tomcat 5,Possible thread/memory leak with use of WebSocketContainer,0
+35852,14208,[PATCH] Speed up the StarTeam checkout task,[PATCH] StarTeam checkin and checkout tasks do not respect repository status flags,1
+49863,33267,Apache 2.2.14 won't accept short usernames such as jf with respect to userdirs,Startup and shutdown working path not set,0
+7327,7326,ant javac ignores JAVA_HOME set,ant javac ignores JAVA_HOME set,1
+59175,42750,add ACME protocol support for automated certificate management,"Http Post requests not handled correctly if there is more than one space between the ""POST"" and the URL",0
+15576,18161,IllegalArgumentException during adding a cookie,ServerCookie class is throwing an exception based on a cookie value,1
+58350,44869,[PATCH] Make (S)XSSFSheet behavior the same as HSSFSheet when calling getMergedRegions,method getFromUnicodeLE doesn't exist in org.apache.poi.util.StringUtil,0
+48694,36697,WebappClassLoader deadlock if web application uses it's own classloader,Apache2 won't read index.html correctly,0
+23071,37483,Documentation & error handling re use of JRE,NPE in JspDocumentParser when processing characters in a tag file,0
+14555,18130,Cannot stop Apache Server,Windows ME | Apache won't shut off,1
+58545,13747,WsHandshakeRequest inefficient use of keySet,javadoc ignores the source tag for custom doclets,0
+25777,29974,[PATCH] [REGRESSION] Cannot pass composite path reference between scripts,In <Ant> task <reference> no longer copies refs based on refs,1
+39041,39344,Corrupt .class files in .exe distribution.,Can't run servlet examples after installation,1
+20036,42686,Trailing Dots stripped from PATH_INFO environment variable,Apache converting double slashes to single slash,1
+5366,55488,javadoc task does not pass args to doclet,Add .ico and .woff file extension to default suggested exclusions in proxy recorder,0
+22439,22535,NPE compiling JSP Document,JSP XML Syntax problem,1
+1902,44034,Filter request wrapping fails on the first request,mpm_winnt doesn't call monitor hook,0
+33604,40584,classconstants filter reader reads a limited number of constants per class.,loadproperties task reports IOException on en_US.UTF-8 locale,1
+24299,6929,"combining border-right, border-left in table-cells with background-color in table-rows",Cells border hidden by cells background,1
+22230,23936,welcome-page redirections don't preserve sessionid,DefaultServlet loses session ID when sending redirect,1
+7231,11632,If <filtersfile>'s file is changed the <copy> tag does not copy files again with the new filter,java.net.BindException: The socket name is already in use.,0
+37770,39629,proxy: error reading status line from remote server (null),proxy: error reading status line from remote server,1
+43971,41622,ant.bat execution fails if CLASSPATH ends with double-quotes,ant.bat not working on win2k,1
+5246,59105,illegal tag at jsp:plugin,TableEditor : Add ability to paste rows from clipboard and delete multiple selection,0
+59108,8070,TableEditor: Allow rows to be moved up and down,sql-rt.tld is missing '</attribute>' for 'isolation' attribute.,0
+35827,52147,Problem with POST forms with jk connector/IIS/WindowsXP,Getting issues in JMeter with the requests having images embedded with Oracle ADF,0
+45221,45211,WARNING: Unrecognized options: for known options,"configure says ""WARNING: Unrecognized options:"" against valid options",1
+42327,416,mod authn dbd authing with mysql fails no authn configured,TagAttributeInfo constructor signature is incorrect BugRat Report#718,0
+9259,20590,property assignment not working within <sequential>,CompoundVariable - ignore function call errors,0
+5553,28484,Rivet should have the option of using a <?rivet or <? tag,Counter maximum value,0
+7488,7130,JspC generates wrong package with -webapp on PC/DOS/NT/Win2k,JSPC should avoid using reserved Java keywords for generated Java package/class names,1
+23803,26908,Enabling/disabling Thread Groups has not effect when running in command line,deactivation of test plan items does not work in batch mode,1
+40070,40868,APR causes JVM to crashon SEGV,tcnative-1 EXCEPTION_ACCES_VIOLATION JVM crash when using IE7,1
+42095,42607,Apache server does not get installed correctly under Windows Vista,Windows Vista,1
+11635,11638,Installer fails to display license agreement,2.0.40 MSI Installation problems,1
+38047,49825,Request.getReader() broken for tomcat + Apache2.2.0/mod jk_1.2.15,mod_dav PUT treats malformed Content-Range as if it were absent,0
+52443,37467,"Tomcat#defaultRealm shares Realm instance between web applications, resulting in INFO log message from lifecycle",Apache does not terminate suexec CGI processes when connection closed,0
+53676,45826,Uninitialized memory access when parsing DBDParams in apr_dbd_freetds.c could lead to crashes,Apache Dies When HItting the Per User Process Limit,0
+10629,11802,include directive fails when referencing Parent Path within a WAR,jsp:include causes an error when working directly from war,1
+20047,47130,Wrong environment variables with multislash PATH_INFO,After adding alt-text scrren reader not able to read alt text for images.,0
+22030,22900,4097+ bytes of stderr from cgi script causes script to hang,"Perl Scripts executing with debug mode ""-w"" using DBI causing child hangs",1
+2943,4936,rmic core task deletes generated source if sourcebase=base,fixcrlf throwing java.io.IOException: Mark invalid,0
+22818,28698,HTTPSampler table entries lost on focus change,OS X Only?: Changed made to the fields in Response Assertion element are discarded if you click out of the Response Assertion element without clicking an another field.,1
+24863,26001,permittedTaglibs.tld and scriptfree.tld do not validate in xml parser,permittedTaglibs.tld scriptfree.tld have invalid schemaLocation,1
+26644,38342,description for properties,java.lang.OutOfMemoryError: Java heap space,0
+40833,37091,cforms saving is currently broken,Unable to save cforms with Ajax,1
+11872,44036,ANT_LIB not set correctly on Cygwin,rotatelogs.exe seems not releasing old log files,0
+60522,27121,An option for setting if the transaction should be rolled back when a connection is abandoned,"New target-option finishTask, to finish task, even when task fails.",0
+13511,30170,Apache misbehaves if log file reaches 2GB,Logfiles cannot be larger than 2GB,1
+37940,17369,"Php scripts never timeout and report ""W"" state",Footnote duplication,0
+40113,40017,[PATCH] Build failing for Lenya 1.4 latest svn trunk,"Fails when build with Java JDK 1.5, but works with JDK 1.4.2_12",1
+52164,32759,Problems with accents and master page font,METHOD SEARCH not recognized,0
+34007,27921,[PATCH] Unable to set cell format with non latin1 characters,Unicode format support hidden from user-model,1
+39063,39066,"Another fork=""true"" bug (hanging process)","<java ... fork=""true""/> followed by <http .../> hangs process",1
+10711,10899,[PATCH] relative filenames with ../ do not work for JSP-includes,"<jsp:forward page=""../test.jsp"" />",1
+43410,16726,Formulas parsing issues...,External FilterReaders don't get chain()ed,0
+39190,34727,protected worksheet,Exception thrown when trying to retrieve Font Field,1
+36717,15018,Ant does not correctly set the current thread's ContextClassLoader before starting a task,Ant doesn't set the context classloader before invoking a task,1
+41313,11521,A couple of debug enhancements for PropertySetter,Addition of Japanese error message,0
+22020,28447,[PATCH] addition of access atribute to <target..> task,"Add an ""private"" attribute to targets",1
+7932,17307,BSoD Attemping to Terminate Apache with ZoneAlarm Installed,windows 2000 with service pack 3 crashes during httpd stop,1
+59719,59740,XSSFDataValidationConstraint doesn't parse static list text properly,[PATCH] Sheet.shiftRows incorrectly shifts merged region on exists merged region,0
+28086,49401,Apache 2.0.49 crashes on graceful restart,Do not set to null fields in loaded classes when stopping the container,0
+6343,6352,ANT 1.4.1 BUG?,ANT 1.4.1 BUG? (2),1
+29298,45269,SysLog Error Logging,but at replaceText function - String index out of range: -5,0
+18020,11739,jspc timestamp errors,Unable to locate TLDs based on <uri> element,0
+50391,34377,[PATCH] Add support for different flow-name of fo:region-body in FOP,Allow the overriding of 401 Unauthorized returns from an origin server.,0
+2106,16870,broken justification with numeric umlaut entities,Hyphenation bug including bugfix : sporadic mutilation of hyphenated word,1
+49821,45318,Tomcat CLI [PATCH/Contribution],mod_authnz_ldap does not convert passwords to UTF-8,0
+57031,58963,Out of Memory when extracting text from attached files,OutOfMemoryError while reading some Excel files,1
+6400,10720,Tag Libraries not deploying in 4.0.2 final,bug 6400 Tag Libraries not deploying in 4.0.2 final - Linux - Resolved ?,1
+1474,26313,fo:external-graphic rendered as block level object,HTTP 0.9 Request answered with HTTP 1.1 Response,0
+54743,5178,getrow() returns null even though there's data in the file.,wrapper script doesn't grok blank in ANT_HOME,0
+31709,39192,Raises an error on SSL name based virtualhosts (wildcard cert) on some conditions.,Wildcard certificate with multiple name-based vhosts - not found,1
+11035,29699,[PatchAvailable] Apache adds double entries to headers generated by CGI,ftp task erronously assumes FTPClient.listFiles() returns an array of length > 0,0
+44277,15781,OOXML: HSSFRow - get/setHeight and others,Apache segfaults at startup,0
+5335,40081,Text with embedded CID fonts not retrievable from pdf,connot copy paste from pdf to word,1
+32182,29869,[PATCH] update DefaultSiteTreeTest.java so that the test classes compile again,Better support for JSR 77 state notfications at Context and Wrapper,0
+16891,40932,bootstrap problem on Win2K,1 event handle leak in mpm_winnt.c on Restart,0
+29744,11232,CONNECT does not work over existing SSL connection,Proxy's CONNECT hangs,1
+50609,41007,"mod_cache + mod_passenger ""Apache stopped forwarding the backend's response"" error on revalidating cache entry",Can't define customized 503 error page,0
+19429,38861,HTML Pages getting destroyed by leftover from previous 304 message,ApacheBench: write_request returns after EAGAIN,0
+57892,13105,Log once a warning if a symbolic link is ignored (e.g. to web.xml ),Zip does not throw error when there is not enough space,0
+44902,45100,FOP 0.95 does not resolve server path names.,Fop 0.95 beta release is not able to load an graphics file,1
+59898,59321,Wrapper script argument processing broken on Solaris,"bootstrap/bin/ant script fails when building ant with syntax error, possibly an un-matched quote",1
+39298,28402,%HOME% should be %HOMEPATH% in ant.bat on XP,ant.bat does not call antrc_pre.bat,1
+10495,50,READ-Error,New layout engine for tspan/text x/y/dx/dy,0
+47526,39709,XML signature HMAC truncation authentication bypass,[PATCH] Preview Panel not Window,0
+49968,44828,[PATCH] Improve font matching,Font Family names with digits in them cause Batik to throw exception,1
+46127,44355,Leading and/or trailing spaces don't contribute to <text> bounding box,"tspans sometimes incorrectly aligned when text-anchor=""middle"" is used",1
+55325,55337,Negative value in average column of Aggregate Report,negative value in average column in aggregate report in jmeter 2.9,1
+34131,34001,Regression: cannot create JavaMail sessions with MailSessionFactory in Tomcat 5.5.8,NamingException,1
+41504,41506,Illegal access: this web application instance has been stopped already,Illegal access: this web application instance has been stopped already,1
+43600,43602,Configuration of CHARSET does not REspond to Page or Server Configurations,Configuration of CHARSET does not REspond to Page or Server Configurations,1
+11506,16305,Sample documents for HDF errors,NegativeArraySizeException,1
+53695,4960,== locking doesn't apply the effect desired,cloneNode(Document) is broken again in 1.4.4,0
+3654,10101,ant.bat support for 4NT fails,identify 4NT not work,1
+40209,45048,"with huge build files, ant crashes with a RuntimeException: Mismatch - popped element = task:ant finished target element = target:update",Outloook message files (msg) saved as outlook-unicode are unreadable,0
+14496,29892,Cannot upgrade any version on Windows. Must uninstall first,Allow install without uninstall,1
+59895,59894,Cannot load mod_jk.so into server . undefined symbol: apr_atomic_inc32 (Apache 2.0.65 ),Cannot load mod_jk.so into server . undefined symbol: apr_atomic_inc32 (Apache 2.0.65 ),1
+555,56051,Type of stroke-dasharray,"FarmWarDeployer sporadically fails with ""application being serviced""",0
+33017,4349,XPath Function,No support for fo:simple-link,0
+39976,11136,changed xpath to check uploads in web.xml,DOCTYPE wrong after serialization,0
+14646,56691,"need ""-n"", ""show what to do but don't do it"" command-line argument",Synchronizing Timer : Add timeout on waiting,0
+10514,51098,"""unknown directive ""exec"" in parsed doc"" using includes not includesnoexec","Error in calculating image width/height, if image fits into one cell",0
+4773,34058,My JSP's are not compiling correctly in Tomcat 4.0,text-indent is applied to all FOText areas instead of just the first one.,0
+57804,8669,HTTP Request doesn't reuse cached SSL context when using Client Certificates in HTTPS,<war> error message on bad references could be improved,0
+48236,48158,another workaround for CVE-2009-3555 for the BIO connector,"warn that ""per directory client certificate authentication"" is harmful",1
+49598,49641,Session update fails and adds second cookie header without header name,new session after invalidation during request does not set JSESSIONID cookie anymore,1
+1921,60619,Using >= 150 CustomTags on a JSP breaks the VM for all Tomcats (4.0b5/3.2.2b3-b5),Negotiate precompressed files,0
+3234,7916,Append to output file capability on exec task,"The exec task could have an ""append"" attribute for its output.",1
+56294,58292,Cannot parse an XLSX,FallbackResource breaks chunked encoding sometimes,0
+23613,23643,IE 6.0.28 kills all sessions,"Reply comment on ""IE 6.0.28 kills all sessions""",1
+51446,10371,Can't extract embedded binary attachments(.msg) from a outlook .msg file,Regex engine fails to match substrings,0
+40067,40628,mod_isapi always returns 500 status code,mod_isapi always returns status 500. Bug is in core (libhttpd),1
+58485,57228,[PATCH] Use common unit test for testNoMergedRegionsIsEmptyList,glibc detected *** httpd: double free or corruption,0
+26108,29066,delete task fails for jar file in CWD on WNT,Unable to delete JAR file,1
+34885,35016,mod_cache always runs as a quick handler,mod_cache doesn't cache after mod_rewrite manipulate URL,1
+53147,667,Reordering and removing sheet causes internal data inconsistency,Got socket write error (code=10053) on Tomcat console while pointing IE5 to the image URL,0
+58260,53209,Formatting Fails after 32768 Rows. Works again after 65538,Too many styles corrupts the excel,1
+32056,37790,Broken links in Online Manual,server blocks on error return from POST_READ_REQUEST,0
+7932,12506,BSoD Attemping to Terminate Apache with ZoneAlarm Installed,AFD.SYS locking pages in memory,1
+29382,29764,GenKey task depends on path for java keytool,genkey fails when the jre bin directory is not in the path,1
+59636,50046,UserDir is not accepting more than one directory location,SMTPSampler partially ignores the plain body checkbox,0
+23382,59373,invalid javadoc command line on win32,Configure default workers,0
+56451,48903,JNDI lookups under java:comp/Resources do not access <Context aliases> resources,ClassLoader deadlock when compiling JSP pages in 6.0.26,0
+1380,1997,I think that having conditional fails make more robust build files.,fail task should support unless attribute,1
+28521,56652,dead link on documentation page - http://httpd.apache.org/docs-project/docsformat.html,EL defineFunction does not support method signatures with arrays as arguments,0
+43298,37875,"log4j.dtd defines class attribute for category element, but not for logger.",table-cell (header) lose line after pagebreak,0
+37464,6245,SEVERE: Socket error caused by remote host,"missing ""/"" at end of <pathelement> tag",0
+44995,11070,Custom HTTP-Error codes get remapped to 500er codes,[PATCH] SVFractionalFormat fixes,0
+28767,45842,Problems with german umlauts by using jmeters http-proxy,FOP_OPTS is not used by fop.bat and fop.cmd,0
+44610,32426,Document Java versions needed by Ant,Setting AuthLDAPRemoteUserIsDN breaks require user,0
+41538,45999,Unable to run Tomcat as a Windows service under JDK 1.6,Tomcat 5.5.17 won't start service with Java 1.6_5+ installed,1
+6606,3934,META-BUG problems with delegating classloaders,the classpath of style task not used,1
+39363,30802,exception handling of faulty [web service] SOAP message,Getting org.xml.sax.SAXParseException: cvc-complex-type.3.1 while parsing XML with elements having same name but different complex types,0
+2320,2977,admin - context admin - view all contexts is broken,"Exception when trying to ""View All Contexts"" with the context administration tool",1
+39116,39117,Windows,Windows,1
+35897,56564,Password protected files,RecordFormatException: Unknown encryption info 4,1
+40423,22483,APR connector performance,cgid dies frequently,0
+53452,50012,[Patch] Segmentation fault in dbd_remove,Please fix code in mod_session_dbd.c (dbd_remove),1
+11997,42581,"NT MPM assertion ""(rv >= 0) && (rv < threads_created)"" failed",\server\\mpm\\winnt\\child.c,1
+48609,48610,Please add 'Since Ant 1.8.0' for 'property' task's 'relative' and 'basedir' attributes documentation.,"Property parameters 'relative' and 'basedir' should be marked ""since 1.8""?",1
+48191,49468,Problem with mod_jk 1.2.28 - Can not render up the page on browser after a long wait,Application stops working with errno=11,1
+37219,37357,keep.together.within-page=always is not working,"extern ""C"" linkage specification in unixd.h is required for C++",0
+43991,38786,Contributing a URLResourceFactory,"""IndexOption VersionSort"" has problems with trailing filename parts (extensions)",0
+301,342,<jsp:plugin> generates bad code. BugRat Report#554,<jsp:param> tag produces <EMBED> applet parameter value without double quotes BugRat Report#616,1
+249,39389,Copy command is not case retentive BugRat Report#401,Excel doesn't display extended ASCII WingDings.,0
+38134,40738,NoSuchMethod exception during xslt task with Java 1.5,Excel autofilter problem,0
+48200,46723,Allow SMTPAppender to have replaceable parameters in Subject using MDC,log4j subject line host expansion,1
+7748,31106,only last cookie is sent to the client,"VMS cannot handle long command strings, java, javac needs to use -v option..",0
+975,3520,Problem of loading environment variables,environment variables with linefeeds not processed,1
+25183,36752,org.apache.poi.hssf.usermodel.HSSFSheet.setPropertiesFromSheet NullPointerException,Some debugging aid - test existence of task definition,0
+31225,31224,Need embedded page sequence functionality,Need embedded page sequence functionality,1
+2107,11970,"indentation in ""em"" units is larger than the letter ""m""",Garbage in access.log,0
+23858,18614,"message type should allow types other than ""text"" or ""html"", to support GBK encoding",charset support,1
+7936,37688,org.apache.batik.util.Base64EncoderStream causes compiler errors in VisualAge for Java,script task confuses Ant references,0
+16700,14250,Failure creating HSSFWorkbook : file uploaded from client : size more than 64.5 kb,Alternate UserDirs don't work intermittantly,0
+48804,27241,import and extension-point / extensionOf not working as documented,coding mistake relating to requests_this_child - it counts up and/or down depending on which source file you look at.,0
+41887,40970,-T option unavailable for Apache 2.0.x/2.3.0 -> available,very slow start of server when having big number of vhosts,1
+7829,7402,On redirect and close: Cannot find message associated with key 'responseStream.suspended',Localized responseStream.suspended message not found,1
+51359,29006,Added shebang check for //! so that .js scripts work as CGI based on similar .vbs from [Guenter Knauf],image upload screen for bxe lacks i18n,0
+49492,33333,The fileset resource collection doesn't handle file/directory names with spaces,Enable <import> task within targets,0
+5908,5894,java.lang.IllegalStateException: zip file closed,Manager get IllegalStateException during 'install' command,1
+53721,5586,Formula Shifter doesnt update Ref3DPtgs correctly when a sheet is shifted or deleted,make parser faster !,0
+52794,57696,Log file shows ssl port as 443,HTTP Request : Improve responseMessage when resource download fails,0
+53528,21266,Inserting consecutive character runs with different character properties not works properly,"""The requested resource is not available"" if symlink in WebApp directory",0
+44112,44114,CGI files doesn't load,CGI files doesn't compile,1
+19036,19752,SSLMutex file: with nonexistant directory in path segmentation fault,2.0.45 core dumps at startup when using custom layout.,1
+40777,28398,[PATCH] Missing ac step in TinyMCE README,"Add ""file"" option to PropertyFile's inner ""entry"" task",0
+47136,31691,Tomcat Compression limited to 48K,HTTPHeaderManager,0
+36003,3016,FAQ references third-party libraries that have been refactored or renamed,install.html has errors around the dist target,0
+40897,44874,String comparisons using '==' causes validation errors with some parsers,canonicalizer not getting intialized,1
+25798,27532,Locator.java can't find tools.jar if jre installation is in uppercase-letters,Ant isn't looking for tools.jar in the right directory.,1
+29077,45346,cvs checkout - no files checkout sometimes,Can not generate the mod_jk.so with apxs,0
+1063,29608,fop does not handle large fo files,FOP out of memory exception,1
+24715,24321,Remote SMTP server fix,"""Access to default session denied""",1
+20619,21302,send_response_header() fails to copy status string's last character,function send_response_header mistake,1
+8992,11137,IE6/XP: Limitation of POST Area within HTTP request?,POST operation fails with many textboxes in form,1
+18613,18563,setproject not called for all created objects,Inherited project field not initialised in custom implementations of FileSelector,1
+37770,44079,proxy: error reading status line from remote server (null),mod_proxy_http randomly fails with 'Error reading from remote server' when connection to backend server is non-SSL,1
+21373,31513,Multiple packages in CvsTagDiff causes StringIndexOutOfBounds,task dependencies are being executed even if 'if' attribute do not match,0
+58315,59098,NullPointerException by XSSFRichTextString.getFontAtIndex,XSSFRichTextString.append(string) applies font incorrectly,1
+34736,34742,Website bug: Log4j download website creates wrong URLs for downloading Log4j,downloads foobarred,1
+45142,44347,"Delete Action does not delete unix path with ""\"" in it",Directories not deleted when a filename contains a backslash,1
+5862,13308,War file does not deploy to specified context docbase,ScriptAliasMatch does not abide by .htaccess,0
+32440,28409,Apache ignores directives for the destination directory when those directories are symlinked.,apply strip_namespaces template were necessary,0
+43901,43015,Last cell number in row is set incorrectly,HSSFRow.getLastCellNum() works incorrectly.,1
+31302,29534,suexec doesn't execute commands if they're not in the current dir,#exec cmd does not work correctly,1
+25142,60101,TIFF 1bpp image with svgbrowser not drawable,7.0.71 (RC): Jasper fails to initialize when running with SecurityManager enabled,0
+3654,8221,ant.bat support for 4NT fails,ant.bat broken under 4NT,1
+60183,60359,missing reason phrase in tomcat 8.5.x,tomcat 9 (and tomcat 8.5) do not send correct http Status Header for Status code 200,1
+34770,55493,Stack Overflow with new (1.6.3) Ant,How to configure OCSP with tomcat and how to test once it's setup,0
+42522,3624,"Add ""if""/""unless"" attributes to <import/>",Cannot remove multiple elements; must remove one at a time,0
+27122,29336,IE plugins cannot access components through Tomcat 5 over SSL,Unable to download PDF using MS IE 6 and SSL,1
+23567,43223,splitting brigades eats memory proportional to number of FLUSH buckets,"flush , ap_rflush.. cause memory leak ...",1
+42802,45010,[PATCH] 'Modified' selector doesn't update the cache if only one file has changed,ModifiedSelector saveCache fails when single file has changed,1
+59914,59915,[patch] poll/unix/kqueue.c IPv6 to IPv4 fallback does not work in serf,[patch] poll/unix/kqueue.c IPv6 to IPv4 fallback does not work in serf,1
+20953,31131,JSPC compiler NPE's when tag libraries not on classpath,errDispatcher not set when called from Ant,1
+764,35834,java.lang.StackOverflowError,file size limitation when specify RE.MATCH_SINGLELINE | RE.MATCH_CASEINDEPENDENT on RE constructor.,1
+50844,36725,"DateFormat.getDateTimeInstance() is very expensive, we can cache it to improve performance",[PATCH] Resources not accessible.,0
+53942,54212,[PATCH] Contents of fo:flow aren't rendered,Only White pages are produces,1
+45253,45415,Unable to build httpd 2.2.9 on Solaris/SPARC,Apache installation always failed with atomic.h and htpasswd,1
+42415,43149,publish/reject/submit notifications should have meaningful subject,Notification message should include action in subject,1
+36207,12937,multiple sshexec invocations to same host fails,WordDocument 1.4 does not compile,0
+45156,49447,Symbol not found: _open$UNIX2003,KeyStoreResolver iterator returns null for symmetric keys,0
+3214,39954,Segfault when trying to build Fop sources,EchoProperties fails when prefix attribute is empty,0
+14161,14680,[PATCH] add translation to GoToPageDialog,Internationalization should have an XML implementation!,0
+26906,28399,"Unable to do operations like Rename/Move, Copy, Paste etc.",WebDAV copyResource function broken for URLs,1
+14164,54959,https makes warning,Async context timeout doesn't work,0
+27050,56806,"keystoreFile parameter, when specified as relative, is not treated relative to $CATALINA_BASE or catalina.base property","[simple data writer], [Linux], ""~"" does not work as excepted",0
+34309,34536,REMatcher freezes,Perl5Util fall into endless loop,1
+51201,43937,Strange behavior REQUEST_METHOD & GET in mod_rewrite,Need methods on HSSFSheet to determine if the sheet is hidden,0
+19251,20634,configure fails with some sed implementations,configure fails on SGI/Irix 6.5.x,1
+38769,18010,fo:basic-link in nested tables: linked areas not positioned correctly,fo:basic-link bad position in table inside a table,1
+13392,15281,"When tag pooling is enabled, release() is not called on tag instances",TagHandlerPool - missing Tag.release() - calls,1
+50541,49609,JNDIRealm: support configuring LDAP sizeLimit (countLimit in SearchControls),Part name comparison in ZipPackage should be case-insensitive,0
+8124,8186,mod_ssl fails to get and release semaphore mutex,mod_ssl stops responding to requests,1
+36444,36443,Building mod_jk on Unix,Building mod_jk on Unix,1
+43329,19103,apr_proc_create behavior change,"Exception thrown attempting to use session ""removeAttribute()"" method",0
+35916,11784,Session listeners not called on cluster server restart,Failure in loading class with destroy method of Servlet,0
+47138,36416,Reverse Proxy & Balancer generate error fault when shutting down on windows,ArrayIndexOutOfBoundsException when initialise PowerPointExtractor,0
+25008,32996,"Enable symbolic links: Release notes not clear about ""allowLinking"" flag.",Need to add Base64Decoding error resource message,0
+9462,41864,make default initialization available as a public method,Wrong link on default home page,0
+51492,12718,HssfWorkBook don't export excel from oracle when exporting more then about 4000 rows data?,A variable scoped within a fragment in a tag file is always expsed as a string,0
+44710,44951,org.apache.poi.hssf.record.RecordFormatException: Unable to construct record instance,Error reading DVRecord with second formula,1
+41289,42041,Error when deploying XML Configuration file URL,"Tomcat deployer can not auto create directory ""apache-tomcat-6.0.10\conf\Catalina\localhost""",1
+58558,54211,NPE in SXSSFCell.setCellValue(RichTextString) when passing 'null' as parameter,OutofMemory Exception while parsing large xlsx,0
+58469,22535,web.xml were deleted after a Out of Memory problem by tomcat,JSP XML Syntax problem,0
+4230,18322,[javac] jikes 1.14 does not support -encoding,"Jikes no longer supports the -encoding flag, causes an error if specified",1
+13392,13194,"When tag pooling is enabled, release() is not called on tag instances",refreshing JSP containing a body tag gives problem on alternate refresh,1
+37770,39499,proxy: error reading status line from remote server (null),"error reading status line, reverse proxy, broken pipe",1
+19645,26384,"Migrate to new documentation: ""Access controlling"" section",enhance CONCAT to allow property resolution within the body,0
+23887,42768,FORM-based login with SSL broken in Mozilla (but not IE6),Wrong border resolution in a table with spanning cells,0
+38799,1118,<junit> task should work so long as junit.jar present in <classpath> even if not among Ant libs,JUnit task problem with classpath nested element,1
+10213,6882,HSSF corrupts Excel file with VBA code in it,Modifying an existing file - Problem when existing file contains a macro,1
+22096,22154,reload through manager webapp fails to redeploy classes/jars,occurs ClassNotFoundException when webapp reload,1
+27836,29990,install- targets should use $(INSTALL_*),Four files could be installed with the wrong ownership if apache was built as a non-root user.,1
+49885,17890,Varying page breaks with multi columned region-body,[RFE] Better Error Message when file read is zero bytes,0
+15679,15678,configure broken if layout begins on first line of config.layout,configure broken if layout begins on first line of config.layout,1
+32253,57673,Marker bugs,AccessControlException accessing org.apache.taglibs.standard.xml.accessExternalEntity,0
+7699,7738,SSI's only work when directly linked.,Server-side includes do not get interpreted for DirectoryIndex files,1
+48417,48419,series of patches to LocalStrings_fr.properties,new file mbeans/LocalStrings_fr.properties,1
+49736,49958,Trailing whitespace in tspan elements breaks text-anchor alignment (only on Windows?),Multi-line text not aligned correctly,1
+37579,39633,footnotes within tables and listsl get lost,Some footnotes not displayed,1
+16871,19438,Javadoc task should quote files in generated file list,Javadoc with java paths with spaces,1
+60067,60068,Tomcat building bug with ant,Tomcat 8 building bug with ant,1
+24384,24644,"""CookieTracking On"" exit signal Segmentation fault (11)",CookieTracking hangs apache (mod_usertrack),1
+54121,41656,add a option to disable checkThreadLocalMapForLeaks,[PATCH] Proposal: some refactoring in the fo tree,0
+52780,44478,Some memory buglets in AddOutputFilterByType in 2.4.1,Add SetEnvIfIP to set env vars depneding on ip subnet matches,0
+30624,45263,unable to load tiles-definition.war when running embedded tomcat,"On the download page, no link to howto verfiy the files",0
+18314,37604,Multiple declarations of same taglib cause exception during validation,<style> task doesn't support the <mapper> aliases,0
+10130,18514,DevStudio cannot resolve .rc #include'd packages,Can't load Apache2,0
+2136,1956,Segmentation fault when running ant,"Ant v1.3 SIGSEGV with JDK1.4 (RH7.1, x86)",1
+51492,7977,HssfWorkBook don't export excel from oracle when exporting more then about 4000 rows data?,Modification required in ap_config.h,0
+33373,5483,jspc precompiling jsp with absolute uri in taglib fails,I18N fails using AJP 1.3 with Tomcat 4.01 final / Apache 1.3.22,0
+25520,10085,Corrupt log lines at high volumes,HTTP request ignoring port,0
+27611,40203,Tomcat Not Responding,"Apache, mod_jk and Tomcat looses sessions",0
+27029,4183,DSO will not build on HP-UX 11i w/ GCC,regexp match gets different results on different platforms,0
+10940,45217,Infinite loop evaluation,MethodGen: LocalVariableTableGen issues,0
+16056,32827,Shared memory & mutex ownership not correctly established for SysV mutexes.,Request for option to fail when filter tokens undefined,0
+18157,34876,Proxy Buffering Disrupts Staged Response Delivery,mod_proxy buffers across chunk boundaries when returning data to the client using chunked encoding,1
+21737,21926,cgi process defunct,Lot of zombi <defunct> with php in cgi,1
+27565,39888,"HTTP request parameters, both text and file",misc/win32/apr_app.c and others include crtdbg.h on WinCE,0
+11590,10320,Can' access array size,memoryfault in mod_auth_ldap - cache,0
+20319,55315,mod_jk2 has no method to pass non-standard env variables,error in ProxyPass URL parsing with interpolation,0
+51300,36463,mvn-install.sh script for installing POI artifacts into local mvn repository,Isapi Redirector is not forwarding PUT Requests with IIS 5,0
+60056,36291,Error in JOrphanUtils if splittee or delims are null,Make Are you sure? dialog optional,0
+57043,58707,"Undo/Redo is called ""abusively"" and has very bad impact on performances of JMeter",Undo/Redo function causes freeze and high memory usage when searching a large .jmx file,1
+19053,28126,"same "".xls"" file can't read - ClassCastException LabelRecord",reading files generated by SpreadCE 1.18 causes Exception.,1
+53046,49621,Image session context lacks control over retained sources leading to excessive memory usage by image sources,image session context lacks control over retained sources leading to excessive memory usage by image sources,1
+51723,48433,makeurl command does not allow relative paths,org.apache.poi.POIXMLException: java.lang.reflect.InvocationTargetException at org.apache.poi.xssf.usermodel.XSSFFactory.createDocumentPart(XSSFFactory.java:61),0
+30200,30524,junitreport doesn't work with Xalan 2.2/Java 1.4.1,exception using junitreport (java.lang.ClassNotFoundException: redirect),1
+43236,37072,Response.setCharacterEncoding() fails after Response.getWriter() and Response.reset(),Encoding mismatch in error condition,1
+10719,21365,Files processed under SQL task are hacked,sql task trims newline with inline comments.,1
+23211,19392,"ServletContext,getRequestDispatcher throws exception for invalid path instead of returning null","Bug in ""org.apache.batik.dom.util.DOMUtilities.java""",0
+15497,15560,deadlock in threadpool,Deadlock in the ThreadPool,1
+47848,28890,[PATCH] Added method createEvaluationWorkbook() for CreationHelper.,[patch] Upgrade Atom Feed from 0.2 to 0.3,0
+54950,54271,ModuleController : Changes to referenced Module are not taken into account if changes occur after first run and referenced node is disabled,Module Controller breaks if test plan is renamed,1
+5124,51252,fo:block-container is not rendered properly using -pcl option,FOP with C++,0
+7488,6939,JspC generates wrong package with -webapp on PC/DOS/NT/Win2k,CommandLineContext.getServletPackageName() returns invalid package name,1
+58942,42774,Create a new Starter that runs thread groups with 1 thread only,dependset incorrectly evaluates newest source when over 24 days old,0
+57915,40693,Dec2Hex returns wrong value when the cell contains long values,"mod_deflate, mod_include and mod_fcgid does not work together",0
+58134,152,Typo in DOAP: progamming,invalidate method and putValue method do not cooperate BugRat Report#182,0
+3644,18957,Errors reloading resources from jars: possible JDK bug,restart context sometimes fails,1
+22030,28816,4097+ bytes of stderr from cgi script causes script to hang,CGI programs will not detach unless STDERR is also closed,1
+44042,44814,Regression in Cookie Manager,HTTP Cookie manager doesn't clear cookie after each iteration,1
+28205,42775,expat detection broken on lib64 platforms,Compilation problems on 64-bit Centos 5 - 32-bit libraries picked up by make instead of 64-bit ones,1
+5335,40467,Text with embedded CID fonts not retrievable from pdf,Fix encoding in the PDF output when using custom fonts (ToUnicode table),1
+50060,3939,IndexOutOfBoundsException when reading numCharacterRuns() for a read-back DOC file,HttpServletResponse.SC_UNAUTHORIZED incorrectly trapped by Tomcat,0
+46620,10598,RSA Web Agent,Apache 2.0 on XP will break down files bigger than 64KB,0
+21335,30147,if apache doesn't start cleanly - SSL fails to start EVER (until after reboot),SSL segfault won't restart -- shared memory exists,1
+54914,16052,mod_dir DirectoryIndex breaks WebDAV PROPFIND / DELETE / MOVE,An option to disable timers should be provided,0
+47526,25123,XML signature HMAC truncation authentication bypass,304 - Not Modified does not return Expires/Cache-Control headers,0
+41713,41714,Occur Error when using listWebdavResources() method...,Occur Error when using listWebdavResources() method...,1
+1876,21718,Namespaces omitted in examples,exports.c errors with undeclared functions,0
+2779,37036,ability to assign a rootCause to an UnavailableException,ld: 0711-317 ERROR: Undefined symbol: .sqrt,0
+43189,43190,Apache 2.2.4 unable to serve image files under HP-UX B.11.31,Apache 2.2.4 unable to serve image files under HP-UX B.11.31,1
+45659,46356,Incorrect user mailing list URL,"The link to the users' archive is incorrect, points to dev archive",1
+13358,15268,javax.net.ssl.SSLPeerUnverifiedException,SSLPeerUnverifiedException on every request when using SSL Coyote HTTP/1.1 Connector,1
+39729,56992,Replace URLConnection with Commons HTTPClient in SOAP/XML-RPC sampler,mod_proxy_html does not parse style attribute,0
+32445,32448,Administration tool is not opened on browser at all.,The administration webapp doesn't work,1
+10127,12628,tomcat 4.0.4 locks jsp files,Jasper puts a lock on .jsp pages that it has compiled,1
+31278,40623,/etc/ant.conf overwrites user's settings of ANT_HOME,Default setting can crush ANT_HOME environment variable,1
+24483,28000,mod_usertrack dumps core...on apache 2.0.48,Enabling mod_usertrack results in Segmentation fault (11),1
+44784,34340,Web Proxy does not handle malformed Content Type gracefully,User name is not stored in UTF-8,0
+22107,19210,some PHP (4.3.X) mssql queries fails with Apache 1.3.28,Unable to read Excel file,0
+21062,33407,"[PATCH] Environment variable interpolation in ""require"" directives",\$ is quoted even with el-ignored=true,0
+40771,12625,Can't read POST data from within a filter or valve,Undocument SSLOptions CompatEnvVars,0
+45378,21991,Slow server response when using DIRECTORY directive,EL cannot resolve JavaBean properties that throw an exception,0
+45333,45952,Header directive deletes multiple headers,"""Header edit"" action doesn't support multiple Set-Cookie headers",1
+2091,2092,Tomcat server 3 automatically shuts down abnormally; can any body tell why the server is shutting down.,Tomcat server 3.2 automatically shuts down abnormally; can any body tell why the server is shutting down.,1
+18559,18179,"Not enough error messages (""Marformed format string"")",Class in package folder causes duplicates,0
+2738,5417,Passing of Streams to core tasks are not good (specially passing input stream to a java task is not possible),"ant System.in on <java fork=""true""> target",1
+7988,38832,Include variables not inherited correctly in mod_include,webservice request sampler adding xmlns:xmlns,0
+6415,11372,Use boolean argument instead of String argument for P4Sync Task,Using Ant for Creating Procedures in DB2 database,0
+42275,42422,running ant off a network share can cause Ant to fail,Locator failing on Java1.4+ with a unix path containing a hostname: URI has an authority component,1
+8935,9932,Deadlock with reload in manager,No shutdown when client still requests,1
+45818,14399,Exception in InputBuffer.read,ISAPI Call w/o params will crash,0
+6709,7715,"Images on protected areas have not ""Last modified"" header",Apache+mod_ssl+mod_jk cannot download a file in IE,1
+48093,2586,API Documentation (doxygen) noise (2nd patch),Netscpe JRE-Plugin SSL BeanInfo not found problem,0
+12700,19601,[PATCH] Please allow Ant users to define the default set of excludes,Add 'Thumbs.db' to default exclude list.,1
+46542,25090,mod_ldap docs incorrectly state that SSL isn't supported with Solaris LDAP SDK,htpasswd usage help output with unix line endings,0
+52388,55581,OpenBSD and worker mode,Support concurrent connections to same FastCGI process,0
+7490,12421,fo:leader pushes words out of line,Strange <fo:leader> behavior,1
+147,350,MIME types no longer read from conf/web.xml BugRat Report#171,Tomcat3.2 doesn't support user defined MIME type in \conf\web.xml BugRat Report#629,1
+25698,26696,tutorial-writing-tasks-src.zip corrupted,Corrupted zip file,1
+25656,22870,"server-status reports wrong value of ""Total Traffic""",Apache 2.0 logging bogus transfer info,1
+7513,8396,Proxy not downgrading responses for HTTP/1.0 clients,Additional characters send through when modproxy is enabled.,1
+56850,56851,NPE in XmlLogger.buildFinished,NPE in XmlLogger.buildFinished,1
+23150,44881,[Patch] JUnitTask does not mark timed out tests as failed when forked,libapr uses /dev/random as default entropy source on Linux systems,0
+4230,14708,[javac] jikes 1.14 does not support -encoding,Invocation of JIKES Compiler on Windows Platform,1
+52858,44314,"High CPU load in the NIO connector, when a client breaks connection unexpectedly",Not possible to add more than one SyncTimer,0
+12602,45438,file corrupt,mod_rewrite.h inaccessible by apxs,0
+49503,7646,"Connectors do not bind to their ports in Catalina.load(), but only later in start()",One <fmt:param> tag must be supplied ...,0
+55384,60540,Setting a precalculated String value on a formula cell clears out the cell using SXSSF,Cannot resolve element with ID idSignedProperties,0
+10077,10086,HTTP request ignoring port,HTTP request ignoring port,1
+8223,8567,mime types code case sensitive.,JPG problem with MIME,1
+12730,31253,values dont get copied to another sheet.,Vetrical text in SVG graphics is munged.,0
+28998,6396,[PATCH] Javadoc syntax error corrections,LoggerBase class is package not public,0
+58139,41845,Log4J 2.3.0 - org.apache.logging.log4j.core.osgi.BundleContextSelector - ClassNotFoundException,Sorting the controllers' items in context menu,0
+35700,40689,SetHandler breaks DirectoryIndex (error 404),Fckeditor.java does not reload content before validation,0
+7689,51537,Performance problem with Xerces parser,HTTP Proxy Recorder does not always record content-type/accept headers for json requests,0
+31942,52137,Problem Compiling httpd-2.0.52 and Openssl-0.9.7d,Problems with HTTP Cache Manager,0
+53418,47886,"New Option ""Delay thread creation until needed"" that will create and start threads when needed instead of creating them on Test startup",Use ThreadPool for threads rather than create/start() with delay,1
+47493,5990,HSSFCell.setCellValue(String value) & HSSFRichTextString,Starting in another directory problem,0
+12730,17196,values dont get copied to another sheet.,"Cell Formulas , which referring cells written by POI , are not automatically calculated",1
+35129,14877,[PATCH] FormulaEvaluator functions added,Coyote HTTP not using the port numbers I specify in server.xml,0
+42140,39476,/{pub-id}/{module}/... URLs interfere with areas,Improve build.xml file,0
+34290,57981,[PATCH] Wrong class cast in DefaultPolicy.getRoles() and URLPolicy.getRoles(),Require a minimum of Java 7,0
+55598,56978,mod_rewrite unable to proxy websocket URIs,"Enabling ""showoutput"" for a JUnit task makes it dramatically slower",0
+57776,57831,Fragmented message error,Fragmented JSON Messages Causing IllegalStateException,1
+41538,44764,Unable to run Tomcat as a Windows service under JDK 1.6,service wont start if JDK 6u5 is the only Java installed,1
+10422,10221,"htpasswd overwrites last user, no more users can be added",htpasswd overwrites existing file,1
+8929,39293,"p4sync force=""false"", ""no"", etc.. still forces","FOP can't support bold,italic for chinese/other multiplybytes fonts",0
+52989,24031,JMeter client(OS enabled IPv4 & IPv6) couldn't control both IPv4 only JMeter server and IPv6 only JMeter server at same time.,Passphrase protected private key in SSLProxyMachineCertificateFile causes SEGV,0
+27162,30069,SQL task doesn't work with Informix IDS 9.2,Task SQL - Method can be called only once.,1
+29022,33114,"[blog publication] publish sidebar: ""The XML page cannot be displayed""",Missing dutch translation,0
+56370,49439,tomcat-users.xml contains legacy roles,Bug in mod_userdir which prevents suexec from running,0
+40944,42148,PropertyConfigurator.configure( URL ) does not close the resource stream,PropertyConfigurator.configure() does not close properties file,1
+33966,40614,Java 1.5 Gives File Not Found Errors,java.io.FileNotFoundException when editing page,1
+37145,37421,data loss with httpd-2.0.55 reverse proxy method=post,mod_proxy doesn't pass data >8kb,1
+26507,27056,Jasper Generator java Error (useBean ObjectArray),Jasper taglib <useBean> bug!!,1
+59683,21370,ANT 1.9.7 on HPUX ignores command line arguments,If 'SSLVerifyClient' is configured a FreeMemoryRead occurs in the case of a MSI5.0 browser and enabled Keep-Alive,0
+32545,19411,"Add ""p4tag"" ant task for perforce optional tasks",AccessDeniedException is thrown instead of ObjectNotFoundException,0
+31858,32067,regular expression matching broken on amd64,SIGSEGV of mod_rewrite on AMD Opteron,1
+44234,18174,Not Showing Protected Directories in Indexes option,"""servlet instance for Invoker.scroll unavailable"" continuously logged by Tomcat",0
+13144,13576,Scriplet comment breaks JSPs silently,// comments in <% %> java scriptlet don't compile correctly,1
+39840,41841,Multi page table fails with an endless loop error message,table overflow on page and in table cells,1
+9303,13285,Supoprt Nested ServiceKernel,admin web application fail with virtual host,0
+6305,6537,Using fo:table-and-caption results in empty output,Table is missing in the generated PDF,1
+26468,15860,Troubleshooting with uploading PHP module under XP,"corruption of ""chunked"" requests with zero-size content",0
+27916,29390,context.xml in war appears to require a docBase,Improve location independence by not requiring docBase attribute in context.xml,1
+6592,42233,o.a.c.Host javadocs have mistakes,Rename publication.xconf to publication.xml,0
+11527,12581,Modify DIGEST support for IIS server,connection without algorithm field would be rejected,1
+56516,48763,VariableInfo doesn't handle scope changes correctly,AJP Connectors fail when POST requests don't have a Content-Length header,0
+55999,56224,Scroll bar on jms point-to-point sampler does not work when content exceeds display,JMS Poin-to-Point sampler: scrolling does not work,1
+19523,19884,zip/unzip should have the capability to use a mapper,zipfileset should allow specifying a mapper,1
+30865,30868,mod_disk_cache leaves many temporary files slowing file system,mod_disk_cache leaves many temporary files slowing file system,1
+29257,29237,"Problem with apache-1.3.31 and mod_frontpage (dso, official FreeBSD port).",1.3.31 breaks mod_dav,1
+45115,55384,[patch] PCL Render extended to support duplexing codes,Setting a precalculated String value on a formula cell clears out the cell using SXSSF,0
+4347,5651,Apply parallel ignores skipemptyfilesets,apply task w/ skip and parallel works wrong,1
+40780,15085,LDAP Port can't be setted to other value than defaults,generic.LCMP lacks some interfaces,0
+8593,49969,FORMULAS -- Strange bug with Formulas,property environment sporadically not picking up environment variables,0
+11204,13394,JSTL fmt tags: tag body reevaluation,fmt:param (as part of a fmt:message tag) doesn't seem to work properly after tomcat upgrade,1
+16518,19442,unexpected 1xx responses MUST be forwarded,1xx response handling,1
+21538,36079,NullPointerException with SVG background-image,"Wrong default value of <subant>'s task ""inheritall"" attribute",0
+50812,53488,mod_ssl SSLProxyMachineCertificateFile can't use a 2+ depth certificate when server only returns root CA's on its Acceptable client certificate CA names,files are getting downloaded as junk,0
+35627,29516,SQL CSV output incorrectly quoted,request 2 easy enhancements to sql core task,1
+37356,40305,Tomcat does not invalidate sessions after session-timeout period has passed.,The getSession() method returns invalid session.,1
+1917,4558,DTD validator does not check namespace attributes,Undeclared xmlns attributes allowed,1
+6028,9260,tomcats shutdowns automtically,Clean up in AntClassLoader causes null pointer,0
+41201,44395,[jar-task] wrong name for services folder,'service' nested element in 'jar' task should generate a 'services' (plural) folder,1
+55284,41221,repeatable segv,Fix source headers in source,0
+59674,56179,Workbook.write() corrupts non edited BIFF8 file,"ParseException for EL expression ""${((test == true))}""",0
+57765,8718,autodeploy sometimes fails to redeploy the latest war,missing directories,0
+14890,38977,column in a Excel file dissapears,Password Mismatch,0
+54595,36941,[embed] ClassNotFoundException while parsing web.xml,"HSSFCell.getCellFormula() returns ""NO IDEA SHARED FORMULA EXP PTG""",0
+28882,31451,Add if and unless attributes to ProjectComponent.,Adapt Task to allow and check unlessCondition and ifCondition,1
+33065,30111,"The Extractor framework needs better content type handling, here is a patch I made to review",Cannot access certain folders with <Directory> directive,0
+3727,3760,path_info may get lost,"When forwaring from one servlet to another, path info may get lost",1
+26240,53950,APR_SUBDIR_CONFIG does not work with ./configure --help=recursive,setForceFormulaRecalculation does not force formula recalcuation in xlsx documents created with Excel 2010,0
+41234,41473,Intermittent stack trace when switching documents,DefaultBrokenLinkProvider causes MissingResourceException,1
+8124,8890,mod_ssl fails to get and release semaphore mutex,ssl stop serving pages after a couple of minutes,1
+40906,51556,java.net.SocketException: Broken pipe from time to time,Frequent Broken Pipe Error,1
+8925,10275,Service Install (win32 .msi/.exe) fails for port is in use,Windows 2000: Service not found,1
+52873,28904,Assertion failure in o.a.f.complexscripts.fonts.GlyphCoverageTable with fonts having out of order or duplicate glyph indexes,Multipart form problem lost when request is passed to code.,0
+13986,14095,remove default MIME-type,Change default Content-Type (DefaultType) in default config,1
+7932,11476,BSoD Attemping to Terminate Apache with ZoneAlarm Installed,File System Error,1
+18122,11009,The DOMConfiguration javadoc link to log4j.dtd is incorrect.,Cannot access XMLSample page,1
+43334,44260,Garbage characters in Server header and version string when using mod_ssl statically,Abnormal behaviour mod_ssl and graceful/restart,1
+52444,52549,Classloading-based ServletContainerInitializer @HandlesTypes processing can result in long startup times,scanning HandlesTypes causes aggressive classloading,1
+12355,18395,POST incompatible w/ renegotiate https: connection,SSL VerifyClient with POST would be useful,1
+5831,9245,Condition doesnt report no nested tests very well,condition task throws java.lang.reflect.InvocationTargetException,1
+46962,51625,[PATCH] Deadlock in PropertyCache class,[PATCH] The hashCode() of o.a.f.fo.properties.CommonFont is always 0.,1
+16589,13954,Invalidating a session with a HttpSessionBindingListener object type attribute throws IllegalStateException,invalid session passed in HttpBindingEvent on valueUnbound,1
+39979,50225,"Issue with ""LoadModule php5_module",Filesystem placeholder not working with PropertyConfigurator,0
+55075,51233,[PATCH] SXSSF: Pictures skewed on rows which have non-default height,Image is incorrectly resized if custom row height is set,1
+33810,36477,Stream closed errors from JSP tags under load,[PATCH] Start-indent and end-indent attributes in RTF rendering,0
+58099,59020,Performance : Lazily initialize HttpClient SSL Context to avoid its initialization even for HTTP only scenarios,Performance : Avoid useless SSL Context initialization when HTTPClient4 is used,1
+31660,38501,HTTP Version not supported.,Its a blocker.,0
+42272,57170,Rebuild utility fixes,BusinessPlan-Example failes Microsoft Office Binary File Validation,0
+30862,39136,Support Excel Ptg 0x14 (percent),[PATCH] Implementation of PercentPtg,1
+31226,41146,AddOutputFilterByType deflate not active with mod_proxy,filters fail on proxy requests,1
+22782,22783,MalformedURLException: unknown protocol,MalformedURLException: unknown protocol,1
+44656,30561,Tries to retrive error document 404 instead of 406 when negotiation fails,NamingService doesn't correctly start/stop,0
+60102,59559,Improve error message when writing a document that has been closed,Rule M2.4 exception : this error should NEVER happen!,1
+21828,55950,mod_rewrite RewriteCond -U always true,ERROR when RewriteCond with -U test flag,1
+5448,34910,Major refactoring of starteam tasks,Cannot start webdav transactions on resource with space.,0
+41686,42375,Error logging at startup is unusable,Startup error logging is useless,1
+8346,53552,TransactionTagSupport has several issues. See description for more details.,error log corruption when start Windows service from command-line,0
+11379,17568,Jasper performs parallel compilations of same JSP.,virtual host documentation,0
+34608,1318,In mod_vhost alias %O not being parsed,problems with tables (column width and when used in the xsl-after-region),0
+46499,48314,httpd accept() return EAGAIN error,setRowBreak and SetColumnBreak doesnt work with 2007 XML format,0
+22020,23397,[PATCH] addition of access atribute to <target..> task,Need attribute for target tag to indicate hidden/internal target,1
+49795,49796,Crash in Socket.destroy,Crash in SSLSocket.handshake(),1
+29823,31143,'admin' app saves non-latin descriptions as garbage,connection to Data Source error,1
+35142,35141,generated manual pages do not adapt browser width; inconsistent with rest of manual,whichresource page doesn't adapt browser width; inconsistent with rest of manual,1
+48769,59112,[PATCH] Processes in the busy list should not be killed during graceful restarts,mod_fcgid breaks apachectl graceful,1
+26003,1859,Missing workers.properties and bug in the example page online,org.apache.fop.apps.Driver.reset() doesn't fully reset driver,0
+49158,48913,More than one JSESSIONID cookie headers set,Request.changeSessionId adds a second Set-Cookie JSESSIONID,1
+51488,51255,Assertion: Variable name scope is shared among all assertions,Scoped Test Element has wrong state,1
+56537,56625,Using org.apache.poi.ss.usermodel.WorkbookFactory.create(File) leaks file handles,Constructor for HSSFWorkbook leads to memory leak,1
+40164,42413,Read Excel file with Filter on first line generate an ArrayIndexOutOfBoundsException,[PATCH] Log Taglib enhancements,0
+3656,40148,RMIC fails in ant1.4 with UnicastRemoteObject not found,mod_include encoding attribute inconsistency,0
+47540,54049,Custom properties and Extended properties are not saved,[PATCH] XWPFWordExtractor does not extract footnote references,0
+1371,1449,bad interaction between ie 5.5 raptor firewall and tomcat,Page load never completes,1
+9077,19088,SingleSignOn and session invalidate,Session timeout in one webapp cancels all SingleSignOn sessions,1
+50120,50272,.class in a jsp results in an invalid idetifier,Usage of variables named as java keyword leads to .jsp/.tag compilation error,1
+14057,7079,"[PATCH] implement ""text-transform""",org.apache.tools.ant.taskdefs.Manifest cuts lines at 70 chars,0
+43285,45040,Missing EL Coercion causes argument type mismatch,null string from web is converted to 0 in JSF,1
+43013,43014,No mention of limitation regarding deployment with multi-level context paths (e.g. /123/456),"Enable manager to deploy apps with multi-level paths, e.g. /123/456",1
+27410,42483,[POI 2.5-final] - Missing POI License file in the distribution,subant incorrectly complaining about circular references,0
+42215,394,"[Patch] Remove ""pubconf"" suffix from Eclipse project name",Classes not in WEB-INF/classes not recognized as a Servlet (followup to Bug 604) BugRat Report#688,0
+31352,23548,"RFE, Bind to LDAP server with browser supplier user/pass",prefork model on solaris 2.6 mod_ldap leaves connections to ldap in close_wait,1
+38921,44664,findSimilarColor is isn't working,poi does not find Similar Color,1
+33685,42954,Unable to install in the path containing non english letters,"Installation Setup can't find ""Program Files"" in localizated version",1
+3857,4182,Non fatal JIT error,problem in running ant,1
+47747,47855,java.lang.RuntimeException: Shared Formula Conversion: Coding Error,java.lang.RuntimeException: Shared Formula Conversion: Coding Error,1
+39427,42473,HTTP Proxy Server overwrites selected item,Apache2 problem with MaxClient and/or TimeOut,0
+18283,1400,JK2 module for AOLserver,SSLServerSocketFactory.java does not support the same keystore semantics as keytool,0
+11778,12229,2.0.39 to 2.0.40 upgrade fails to load PHP module,Apache 2 unable to start with php-4.2.2 as module,1
+51359,24470,Added shebang check for //! so that .js scripts work as CGI based on similar .vbs from [Guenter Knauf],"Add new timestamp properties, MSTAMP and SSTAMP",0
+21102,4900,problems installing apache 2,CC or JNI C compilation task,0
+58841,2441,BackendListener : Allow samplersList to be a regex,Fop 0.19 fails to shutdown when running -print,0
+39877,9254,Top/Bottom borders are missed when table spans more than 1 page,JDBCRealm leaves open Statements,0
+14888,53829,Incorrect <jsp:plugin> tag translation,Timed out websocket hangs on send,0
+54207,48163,javaURLContextFactory javadoc refers to defunct package names in initial context properties,JMeterTestCase for org.apache.jmeter.protocol.http.control.CacheManager,0
+31121,41558,"echoproperties: Add suffix attribute and property attribute, etc",Unnecessary synchronization caused by JspFactory.getDefaultFactory while servicing JSPs,0
+37501,37489,IntrospectionHelper is not thread-safe,IntrospectionHelper not thread-safe,1
+48669,48670,manager applications have broken links in list of deployed applications,manager applications have broken links in list of deployed applications,1
+7441,8604,RFC 2616 - Apache incorrectly expects a non-empty Host header,"Decimal ip gives ""Bad Request""",1
+30354,31456,Wrong task in example ant build.xml,Error in Users Guide / Manager/Custom Ant Task example,1
+32730,33055,Error 500 on Non-UTF-8 Encoded PATH_INFO on Windows,"path_info is converted to iso, CGI scripts break on migration from 1.3",1
+43548,47324,xml schema for tomcat-users.xml,sessionsList.jsp uses absolute urls which doesn't work for Tomcat behind a reverse proxy,0
+5421,6729,Timers at Logic control level,A paceing feaute,1
+40903,40902,"how to do for preventing the EL parse the ""."" as Operators?","how to do for preventing the EL parse the ""."" as Operators?",1
+49430,50368,Bootstrap failure using JDK 1.4,Copy task fails with: Invalid argument message,1
+42055,5615,<exec> task on Cygwin needs clarity,Tomcat 4 webapp module won't compile on FreeBSD 4.4,0
+7617,13049,Apache race condition causes gratuitous 3-second CGI delay,"Redirection delay (using ""Location:"") using Win NT browsers",1
+47194,16111,RETR fail if client request with relative path name,Reponse assertion: can't get focus on test pattern,0
+30891,23261,Loading configuration problem,"enhance <available type=""symbolic_link"" />",0
+42836,53441,"Can't deploy application with ""path"" attribute when using $CATALINA_HOME/conf/[enginename]/[hostname]/context.xml method",Column formatting not respected when creating new cells,0
+9209,4359,DirectoryIndex not working with .shtm files,BodyTag : doInitBody() shouldn't be called when the doStartTag() method returns EVAL_BODY_INCLUDE,0
+44888,45364,problem in showing Filename and Line number in log file,LocationInformation Incorrectly Parses Location when Similar Named Classes Exist in Stack Trace,1
+3605,27158,svgView does not work when printing from Browser,mail/Session ressource parameter not taken into account,0
+45637,49042,Add configuration option for == vs .equals() String comparisons,an error preventing from constructing an XSSFworkbook in the eclipse environment,0
+33804,3253,Some log messages say 'JK2' when they mean 'JK',"In traditional chinese system, URL decoder does not work properly",0
+38232,14416,error for compiler,blank tag name in TLD cause NullPointerException,0
+11638,47893,2.0.40 MSI Installation problems,Use StringBuilder instead of StringBuffer,0
+37866,38203,"NTEventLogAppender.dll not built, tested and placed in distribution",1.2.13 zip does not contain NTEventLogAppender.dll,1
+42248,51819,Undo-redo support on Test Plan tree modification,Undo option in JMeter.,1
+1673,1678,file upload does not work with mod_jk and ajp13,"When using AJP13, request.getInputStream() terminates on NUL",1
+13807,52913,list-block in table-cell,Configure from an InputStream,0
+4327,4639,access log not rotated,Access log is not switching,1
+10893,6306,{n.m} notation work incorrect if n=0,ejbjar dows not take local interfaces and local homes,0
+39090,39631,Memory Leak: Tomcat files keep references to classes loaded by WebappClassLoader,JCL 1.1 - Log4JLogger.traceLevel becomes null,1
+34034,36284,Jasper didn't respect external entities,External Entities cannot be found in web.xml,1
+12024,17045,[PATCH] Enable junit to inherit Ant properties as system properties,<junitx> adding <syspropertyset>,1
+51236,53274,Font color set incorrectly for black and white color using RGB values,XSSFColor.getRgbWithTint() return white color for black and vice versa,1
+44258,37917,possible memory leak (vhosts fault?) in apache-2.0.61 - reproducable,Not saving response data while writing data to a file,0
+42471,42472,clients with IE7 take 3megs per page load. httpd.exe hangs.,clients with IE7 take 3megs per page load. httpd.exe hangs.,1
+32392,49800,Slide won't compile with new JDK 1.5,Piped Log - ErrorLog - process re-spawn by Apache due to the broken communication,0
+12011,12652,httpd.conf changes don't apply when restarting the Apache service,graceful restart via the command-line fails,1
+52722,51826,An incomplete fix for the resource leak bug in HTMLManagerServlet.java,Enabling / disabling variables in User Defined Variables control.,0
+43935,42762,Tomcat or JVM crash,[PATCH] Kupu doesn't work with proxy,0
+16402,46376,%{REQUEST_FILENAME} needs lookahead in order to contain local path instead of URI,%{REQUEST_FILENAME} does not hold full local filesystem path to the file or script matching the request,1
+48069,52766,Log Files not getting updated while using isapi_redirect.properties,mod_proxy_html connection dropped when back end redirects with headers only,0
+41434,59309,[PATCH] Fix PDF Genaration for non ASCII compatibable locales,Not able to create .so file in modules while installing httpd-2.4.18 on HP non stop,0
+37517,37544,Document Creation Should Validate and Warn for Special Characters,problems while using ' in Document ID,1
+18956,29568,p4change task causes build to hang,P4Change task wouldn't replace description and hangs when creating new changes,1
+54327,19177,cellIterator skips blank/unformatted cells in a row,Litmus test failing as <DAV:no-lock> not recognised by the server,0
+43083,30582,[SUBMIT] sshsession task,New task to allow tunnelling nested tasks through ssh,1
+51615,50566,"Line 267 of ""org.apache.tomcat.jdbc.pool.PooledConnection"": double assignment typo",Duplicate assignment to connection variable,1
+3877,33051,"{n} and {n,m} not thread safe",StringIndexOutOfBoundsException and RESyntaxException in RE.java,1
+53858,56913,Reading Hyperlink address having number sign(#) from cell giving improper link address,Replace usages of o.a.p.util.ArrayUtil.copyOf* methods with replacements from j.u.Arrays,0
+25623,50661,The forEach JSTL tag doesn't release items,c:forEach tag doesn't release his list - it causes temporary memory leak,1
+43019,48277,valid absolute request uris + mod_jk 1.2.23 return 400 Invalid URI,TraceEnable directive not secure by default,0
+57699,57914,Support Strict OOXML files,NPE on OPCPackage created with Excel 2013,1
+45273,45347,mod_dir bypasses mod_cache,CACHE_SAVE filter is not executed,1
+13742,19559,TagSupport not release all attributes,Add Webtests,0
+55622,56203,AuthnProviderAlias does not work w/ authnz_ldap in 2.4.6,AuthProviderAlias broken in 2.4 whereas was working in 2.2,1
+58542,52312,Improve McastService property management,Clone sheet with images and shapes corrupt workbook sometimes,0
+47413,47487,There is difference in composite ${a}${b} EL expressions between 6.0.18 and 6.0.20,"""null "" as result of expression evaluation",1
+58681,8209,GraphiteBackendListener : Don't send data if no sampling occured,Buffer for response input stream too small,0
+12421,32271,Strange <fo:leader> behavior,ant tasks fail when uri contains special characters,0
+913,35611,faulty implementation of org.w3c.dom.css.CSSValue,Inconsistency with SetEnv and SetEnvIf,0
+26137,26704,<java> task ignores the append attribute,Java task: append attribute not working,1
+29619,15981,Excel file becomes corrupt after sheet deletion,large file handling,0
+47709,47859,Issue with parsing the 'font' shorthand,added regression to font-shorthand-test.fo that shows bug,1
+10940,43655,Infinite loop evaluation,The example of additivity in the documentation isn't correct,0
+29754,31337,Disabling/Activating multiple Samplers at once,Multiple Activate/Deactivate in TestPlan does not work,1
+12172,39746,Path specification when setting a cookie with mod_rewrite,mod_rewrite & mod_proxy & %2F in URL,0
+39332,34264,mod_cgid does not work with worker MPM on Solaris,Broken mod_cgid under Solaris 10 with Worker MPM,1
+18906,19443,[PATCH] Added support for custom components that need classloading,__floatdisf: referenced symbol not found,0
+39993,8394,Bad error message: <unwar> type,Ant cannot find classes for user-defined tasks,0
+35243,35720,Constantly restarting Tomcat because Xerces Parser cannot be instantiated,"Updating JSP causes error ""Provider org.apache.xerces.jaxp.SAXParserFactoryImpl could not be instantiated: java.lang.NullPointerException""",1
+3534,5728,"FileUpload doesn't work with Apache, mod_webapp and tomcat 4.0 RC1",ServletInputStream truncates multipart/form-data,1
+25559,14453,threads after reloading application,mod_rewrite external programs disrupted by URLs with newlines in,0
+24942,19162,Tomcat 5.0.16 / Windows 2000 Service does not start,AbstractVisualizer.configure() isn't called when FilePanel's filename field is cleared,0
+3293,51911,Please refer to Tomcat 3.x bug URL -- see if applies to 4.x,[PATCH] CCITTFax T.4 Group3 1D image encoding issue,0
+3707,3759,Custom action attribute of type Object does not accept literal string value,Conversion from String to Object doesn't work.,1
+23443,25692,reference vs referencing element bug,[PATCH] add toString() to Trait.Background class,0
+17453,24729,apache refuses to serve files > 2GB in size,Apache 1.3.x cannot handle files greater than 2GB,1
+52518,46125,Documentation enhancements,Setting large cookies in the request causes Tomcat to abort the connection,0
+24250,2527,JMX ant task failed,maxProcessors in server.xml doesn't use unlimited option,0
+20953,28695,JSPC compiler NPE's when tag libraries not on classpath,Jasper as Ant Task throws NullPointerException on compile error,1
+8174,8751,Using mod_proxy reverse proxy with mod_ssl causes hang,Reverse Proxy to HTTP web application server causes browser to hang.,1
+54910,1760,Format %{Foobar}o cannot be used to log Date and Server reply headers,letter-spacing and whitespace,0
+39698,40752,Large images corrupted,Large images are partially sent.,1
+10664,11872,wrapper script fails on cygwin if ANT_HOME is a Windows path,ANT_LIB not set correctly on Cygwin,1
+48026,48852,Duplicate PageSettingsBlock record on XLS saved with Office 2003,Getting Duplicate PageSettingsBlock record (sid=0x89c) with POI 3.6,1
+248,258,addCookie will not work if it is followed by sendRedirect BugRat Report#400,response.SendRedirect() resets/destroys Cookies that were set by response.addCookie() BugRat Report#440,1
+21796,25475,SocketAppender doesn't fall back with FallbackErrorHandler,ErrorHandler does not work for SocketAppender,1
+11637,58453,PROPFIND returns invalid XML,Null pointer exception when disabling Capture HTTP Headers,0
+13483,51651,[PATCH] getNumMergedRegions() throws NullPointerException,"Hook in before log4j starts, e.g. UnrecognizedElementHandler",0
+46467,46856,Apache-childs segfault when number of childs reaches 130,"null pointer exception, segfault, epoll.c",1
+17776,56052,JAVA_HOME variable must not include /jre,ap_session_load called multiple times for expired session creates new session each time,0
+43167,2547,Adding status=i|I (Ignore Errors) option for ProxyPass,Corrupt tar file,0
+57342,54523,Writing very large file via SXSSF leads to corrupt file,".xlsx files more then 80000 rows can not open in excel (got ""Excel found unreadable content"" error)",1
+40470,40549,isapi return wrong status when use ServerSupportFunction,HSE_REQ_SEND_RESPONSE_HEADER doesn't send header and crashes httpd,1
+10175,4991,Welcome file absent from standard-examples.war in Standard Taglib 1.0,text between echo tags written to second line of file,0
+30764,51279,JDK 1.4.2_05 has new org.apache.xpath.compiler api... now private m_functions field,log4j.properties doesn't support environment variable,0
+32023,32028,CGIServlet fails to handle post message with multipart/form data,CGIServlet fails to handle post message with multipart/form data,1
+2314,9811,Junitreport does not properly handle Junit test times >= 1000 sec,Patch for Unknown PTG UnsupportedOperationException,0
+27399,43561,Problem with HTTPD_ROOT,apxs -q anomaly,0
+27122,30618,IE plugins cannot access components through Tomcat 5 over SSL,pdf problems with security,1
+59867,42836,Manager's 403.jsp contains incorrect documentation,"Can't deploy application with ""path"" attribute when using $CATALINA_HOME/conf/[enginename]/[hostname]/context.xml method",0
+43492,43490,AddDefaultCharset not working in directory index HEADER files,AddDefaultCharset not working in directory index HEADER files,1
+27748,25764,"ldap auth periodically fails, requires restart",LDAP Auththentication & Connection pool Problem,1
+7762,53902,stdout logfile handling,Add scope to header table cell,0
+22174,22187,tomcat service launcher does not accept path to jvm.dll with spaces,Tomcat 5.0.6 Problems specifying the Java VM for the NT Service to use.,1
+11688,54786,<i18n:message> cannot find <i18n:bundle>-tag,Date formatting does not support double-quotes as escape-character as Excel does,0
+20462,17701,Potential fix in ssl_engine_init.c-->stopping or restarting Apache 2.0.46 under Windows causes a crash if a module logs in its cleanup routines,Using shmcb and Openssl 0.9.6i causes a GPF on Apache service shutdown,1
+21045,12578,Manager app does find resources,JSP forward not working OK from JSP include,0
+19530,10896,[PATCH] graphics.xml: Link to Batik site for Rasterizer documentation,Parsing ContentType error,0
+13204,41349,RewriteRule with RewriteMap ignores default value,rmic should strip out -J compiler args when not forking,0
+25236,7406,superfluous double vertical scrollbar in assertion results view,"GTest.replaceMarkers(), 127.0.0.1, bogus test failure",0
+51395,51652,First application that loads SAXParserFactory causes Class loader memory leak,Saxon JAR in the application's WEB-INF/lib will cause javax.xml.parsers.ParserConfigurationException: AElfred parser is namespace-aware,1
+13397,47474,ant.bat causes a NoClassDefFoundError,View Results Tree support for plugin renderers,0
+57544,60581,Server CPU maxed out (100% per core) randomly after 10 to 30 hours,tomcat8 at 100% cpu when trying https on port 80,1
+42475,42489,JSP Compliation error when the page <@includes a page with a variable named org and then performs a <jsp:forward>,JSP Compliation error when the page <@includes a page with a variable named org and then performs a <jsp:forward>,1
+25672,58955,Server 2.0.48 mod_proxy cannot read cache when the data file contains 'Cache-Control' header,Request view http does not correctly display http parameters in multipart/form-data,0
+29846,29851,Handling of error reports,Handling of error reports,1
+51366,41448,One process per webapp,java.lang.ClassCastException: org.apache.fop.layoutmgr.inline.WrapperLayoutManager,0
+55577,4720,mod_access.html 404,wrong default scheme in cmdurl (?),0
+46910,47049,properties files in tomcat-i18n-fr.jar misencoded,"TOMCAT MANAGER appears in Spanish, tildes/accents are not resolved.",1
+25253,52468,Apache2 does not read sometimes from files on NTFS partitions,Invalid LocalVariableTable and LineNumberTable after modifying instruction list,0
+20194,30808,PlainJUnitResultFormatter produces poor output,PlainJUnitResultFormatter's output is mangled when test fails,1
+44154,53351,"Error while using Perl5Util.substitute() method if it has ""/"" character.",make fails if layout begins on first line of config.layout,0
+48960,49520,SSI Servlet should support safe configuration,SSI Servlet should support safe configuration,1
+291,315,Using an html file as the <location> in an <error-page> in web.xml causes a StackOverflowError. BugRat Report#538,setting <error-page><location> to an html file causes a stack overflow BugRat Report#573,1
+11798,57918,use of response.flushBuffer in .jsp script results in unterminated HTTP response/ browser hangs,"'127.0.0.1' is not recognized as an internal or external command, operable program or batch file.",0
+49373,49989,Property expansion inaccurate for prefixed file-based property loads.,Environment variables no longer work from property files,1
+14076,23135,"DESTDIR fails for ""make install"" for xml/expat",DESTDIR not working in included expat,1
+46634,19114,"Requests sometimes take too long, wrong time taken reported in logs",RequestDispatcherImpl does not set root cause exception,0
+60005,34514,NPE in XSLFTextParagraph.getDefaultFontSize(),On a busy server with MPM Worker apache 2.0.54 crash permanently,0
+2584,37726,target if attribute doesn't understand multiple properties,"add support for multiple conditions in ""if"" and ""unless"" attributes",1
+31360,32692,Extension.getCompatibilityWith,Extension.getCompatibilityWith contains broken logic,1
+50974,6279,Child process infinite loop / 100% CPU under heavy load,Resubmit to j_security_check mistakenly fetches a page of that name,0
+26372,36250,java.lang.ThreadDeath when trying to reload an application,Tomcat should not return FAIL on ThreadDeath during redeploy,1
+45452,47803,Tomcat - Restriction of 80 file opens?,Support for JUnit 4.x tests defined by annotations,0
+11903,15325,org.apache.tools.zip.ZipOutputStream.finish(ZipOutputStream.java(Compiled Code)) exception while creating a jar file,NullPointerException with Jar task,1
+44679,46177,Cookies are treated differently between 6.0.16 and 6.0.14,Cookie Values are cut off,1
+27485,27714,Client.g STRING limitations,antlr throws an exception when an invalid subfolder is a single character,1
+11277,13927,illegal char value nnn in FO PDF driver.run(),Problem on WebSphere 4.0,1
+16402,40078,%{REQUEST_FILENAME} needs lookahead in order to contain local path instead of URI,Content-length with Content-Range is incorrect,0
+30576,37112,cvschangelog task: CVS log date output format changed on CVS 1.12.9,NullPointerException with cvschangelog task,1
+53808,58313,Broken Links in Manual,Data race inside the non-thread-safe HashMap org.apache.catalina.connector.OutputBuffer.encoders,0
+18667,21827,javah module no longer works with Java 1.4.2,javah doesn't work with java j2sdk1.4.2,1
+204,10942,Long time required to shutdown tomcat if more then 1 or 2 contexts configured in server.xml BugRat Report#313,Segmentation fault using GD - GD::Text::Align,0
+18956,21531,p4change task causes build to hang,P4Change task intermittently fails,1
+59914,59917,[patch] poll/unix/kqueue.c IPv6 to IPv4 fallback does not work in serf,[patch] poll/unix/kqueue.c IPv6 to IPv4 fallback does not work in serf,1
+60303,5686,Console print Exception message after inputing Chinese character and make line feed,The <ejbjar> task doesn't support message-driven beans!,0
+1080,60115,Tomcat fails to server the Welcome file index.wml,Add date format property for start/end date filter into Report generator,0
+55313,52125,No (obvious) way to switch off warnings if JSP jar is not present,StatCalculator.addAll(StatCalculator<T> calc) joins incorrect if there are more samples with the same response time in one of the TreeMap,0
+17497,33530,mod_mime_magic generates incorrect response header,"Truncated Content-Type string ""Content-Type: ( with""",1
+966,26326,serialize xml with internal dtd generate not-well-formed xml,Issue in the Redirect clause,0
+34461,41024,"problems with core <java fork=""true""> task",Problem with Input task,1
+10095,37488,"Within userinfo.c, getpwnam_r does not work as expected on IRIX",(125)Address already in use: make_sock: could not bind to address [::]:443,0
+57003,4536,[patch] Implement FIXED function,Tomcat doesnt kill threads while shutdown,0
+40358,18070,Apache won't restart once module is added,Would Like Dynamic linking of .jmx files,0
+4327,5526,access log not rotated,Log filename rollover in AccessLogValue fails.,1
+17934,23327,Dates too late in jar entries,Timestamp of the files in WAR file created by war task is different by 2 sec.,1
+4510,8990,fo:inline common properties ignored?,background-color works when in fo:block but not fo:inline,1
+59664,15030,BufferReader return fuzzied when use https transfer Unicode char,Can not run multiple instances of httpd,0
+56160,53768,StackOverflowError when using WhileController within IfController,Counter increments if is under If controler with condition set to false,1
+9947,42172,Problem with CompressionFilter,Classloader leak,0
+1759,55602,table-omit-footer-at-break sometimes cause crash,JRE crashes during websocket communication,0
+47581,57957,XSSFSheet.setColumnWidth does not do anything,java.lang.NoClassDefFoundError: org/apache/poi/wp/usermodel/Paragraph when using XWPFDocument,0
+2121,2122,'.' or '-' in bracket expression gives unexpected results,problem with character class sub-parser,1
+8752,10028,HTTPS redirect fails if using welcome-file,Redirect from HTTP to HTTPS broken for default page,1
+4349,21249,No support for fo:simple-link,"Add ""getXxx()"" and ""clearXxx()"" methods to Javadoc task",0
+45273,51057,mod_dir bypasses mod_cache,mod_disk_cache does not cache URL ending in a trailing forward slash (when DirectoryIndex resource is used),1
+55292,54969,XSSFTextBox enhancements,[PATCH] XSSFTextBox doesn't behave properly,1
+46626,47623,Log4J SyslogAppender does not handle the TAG field,"Task.log(Throwable, int) throws NullPointerException on messageless exceptions",0
+51962,48764,[PATCH] last simple-page-master not chosen when force-page-count=odd,Wrong master when force-page-count is used,1
+59557,23317,The fix reported in 2.4.4 failed to fix Password Mismatch problem with Basic AuthType,FOP url Rendering issue.,0
+7932,16472,BSoD Attemping to Terminate Apache with ZoneAlarm Installed,Windows reboots when I try to stop Apache 2.0 Service,1
+17332,4240,Problem in Building mod_jk.so in AIX 4.3.3 (Tomcat 4.0.4)..!,create a resource collection that uses a nested mapper,0
+25899,29386,Encoding bug in Jasper compiler when using <%@ include > directive (pageEncoding attribute),pageEncoding attribute is ignored under certain conditions,1
+14195,14623,NPE from dispatch() when no errCode,ErrorDispatcher generates NullPointerException when handling Exceptions,1
+15020,41348,Reuse of fo-tree,APR_POLL_LASTDESC isn't marked as deprecated,0
+17780,18207,"Instead of updating a jar file, the task overrides it",ear update does not work,1
+29374,60117,Adding ant build script validation support,OneLineFormatter doesn't localize the log level.,0
+23647,14809,"when build fails due to character-encoding problems, no linenumber is given",Static content in body on blank pages,0
+41315,42648,User Defined Variables - parameter per user not working,SWAP increases by the cluster of Tomca6,0
+52597,18849,"border looks like it has ""bites"" taken out of it.","New ""skip"" attribute for HeadFilter and TailFilter",0
+49643,37122,WebDav plus mod Negotiation causes directory creation errors,Console redirection in 1.2.12 causes infinite loop in JBoss,0
+19778,22502,utf-8-encoded source gets mangled in xml-mode,Jasper can't parse a XML format JSP file encoding,1
+14743,28060,"uptodate task always returns true, skips all files",AntClassLoader .getResource( .. ) generate file url that can not be converted into URI,0
+27706,30215,NTLM-Authentication in JMeter,Support for NTLM authentication,1
+3905,25713,request.getIntputStream()/Reader.close() problem.,reference string is too long in <csc>,0
+28882,42522,Add if and unless attributes to ProjectComponent.,"Add ""if""/""unless"" attributes to <import/>",1
+7709,7964,HeaderName does not work anymore,ReadmeName (mod_autoindex) not displaying file,1
+17566,1852,missing files from docs/man (httpd.8 apachectl.8),JSP pages fail to compile,0
+21080,26752,"netcomponents.jar, needed for ftp task, is moved and renamed",java.util.ConcurrentModificationException,0
+50658,50652,Jars information xercesImpl.jar and xml-apis.jar in Apache ANT 1.8.2,SAX2 driver class org.apache.xerces.parsers.SAXParser not found when using Apache ANT 1.8.2,1
+20641,24626,Possible bug in SSL handling,JCEMapper doesn't provide enough feedback on mis-config,0
+55820,54561,Add 172.16/12 range to default internal proxies,[PATCH] Line spacing issue with Slide.draw() function,0
+9153,10940,"RE.match() hangs when using {n,m}",Infinite loop evaluation,1
+41861,59311,Tomcat Windows installer behaves unexpectedly,"Do not send ""Upgrade: h2"" header to HTTP/1.1 clients when SSL/TLS is used",0
+37929,37699,invalidated session causes pageContext methods to fail,c:if test fail when session invalidated using el,1
+24710,18102,<applytask> task (not <foreach>),"A new core Task, that applies a Task to all files of a FileSet",1
+46053,56937,Evaluation cache dependency analysis broken when changing blank values,Allow default context to be used when deployXML=false and context.xml is in WAR,0
+7966,8141,Wrong Content-Length when SSI used as DirectoryIndex,Weird DirectoryIndex/XBitHack problem,1
+51415,50489,Sheet name cannot exceed 31 characters,Apache,0
+18384,21643,creation of jdbc realms is not possible with mozilla 1.3,Cannot create Valve with Mozilla 1.4,1
+5869,33502,ClassCastException during getResource(),DOMConfigurator.configureAndWatch does not perform an initial config,0
+60398,26465,unit test of TestSlowQueryReport is failed,[PATCH] wrong lastrow entry,0
+49711,8210,HttpServletRequest#getParts() does not work in a Filter,fmt.tld and fmt-rt.tld use EMPTY rather than empty for body-content of some tags,0
+52480,5908,TC7 + AntCompiler problems with whitespace in pathname,java.lang.IllegalStateException: zip file closed,0
+45852,47005,"conf/tomcat-users.xml has invalid encoding ""cp932"".",Does not render pages on native Japanese windows server 2003,1
+33215,37425,Cygwin build/install.sh fix (OSTYPE => ext=.exe),NullPointerException while undeploying webapp,0
+3845,4918,Body content is supposed to be empty,Jasper barfs on empty tags in start tag-end tag form,1
+28667,29159,Overview of documents in a certain workflow state,compact list of pages to publish/reject for reviewers,1
+53522,16541,"Cache Manager should not store at all response with header ""no-cache"" and store other types of Cache-Control having max-age value",jndi realm role search cannot handle \ in user dn correctly,0
+59634,59356,XSSFWorkbook#close() violates contract from Workbook#close(),log printed message: this error should NEVER happen! Please raise a bug at https://bz.apache.org/bugzilla/enter_bug.cgi?product=POI,1
+37563,36880,<title> not retrieved from metadata,copy task's includeEmptyDirs= changes after being set true,0
+17879,45875,MultiViews,X509 DN components with multiple occurence not available to apr_table_get,0
+28735,55024,Copy and sync don't allow for low-resolution file times (SMB),[PATCH] MIRR Formula implementation,0
+19336,31485,jk2 crashes jvm (and tomcat),setclasspath.sh: JAVA_ENDORSED_DIRS should be extended with `$JAVA_HOME/jre/lib/endorsed`,0
+43171,39062,index.html policies? - was: Can't create new publication,txt output contains odd characters,0
+2788,2196,getRemoteAddr does not work anymore!,Request is not correctly using remote address in 3.3M3,1
+42475,46126,JSP Compliation error when the page <@includes a page with a variable named org and then performs a <jsp:forward>,Unable to compile class for JSP,1
+36388,38239,Custom error page for error code 401 ignored in Tomcat 5.5.x,Tomcat 5.5.x - Custom error page for error code 401 ignored,1
+45284,46309,allow for regular expressions in FileSet include and exclude,Ant patterns are ridiculously poor,1
+40441,29260,intelligently handling dynamic subdomains,new v-hosting features desired,1
+16791,20364,Can't do partial scriptlet/partial literal even when rtexprvalue is set to true,"Jasper custom tag rtexprvalue=""true"" doesn't seem to be honored for xml attributes",1
+55594,56999,SXSSF producing corrupt workbooks on z/OS with EBCDIC-Encoding,SXSSF Workbook with Java5 is producing unreadable xlsx document,1
+47256,43896,Enable SSL on a per-port basis,Config elements defined with managers are not sent when automatically redirecting via POST,0
+4275,4274,java.lang.NullPointerException,java.lang.NullPointerException,1
+22857,43148,Spaces in Tomcat install directory name causes CGI failure,"LogFilePatternReceiver depends on jakarta-oro, could migrate to java.util.regex",0
+39740,58706,semi-colon ; isn't allowed as a query argument separator,SEVERE: Servlet.service() for servlet jsp threw exception org.apache.jasper.JasperException: /WEB-INF/jsp/***,0
+34812,32716,Problem compiling apr-iconv 1.0.2,Problem compiling apr-iconv 1.0.1,1
+28830,28851,ManagerServlet is broken for war upload (deploy),Undeploy command does not work in ManagerServlet,1
+56777,57444,Allow configuration resources to be loaded from places other than straight off the filesystem,AbstractHttp11JsseProtocol expects KeyStore to be in a File,1
+3061,15137,Link 'click' location doesn't take padding-top into account,links not active with preceeding blocks that use a padding,1
+37759,37511,"For Groovy, dependencies do not include antlr-[version].jar",WebdavResource quashes queryString,0
+28086,29825,Apache 2.0.49 crashes on graceful restart,Segfault in libaprutil-0.so.9.5,1
+5352,58993,.zip files in WEB-INF/lib directory are ignored,failed to extract the correct paragraph direction for docx documents,0
+35907,35908,Java JVM crashes,Java JVM crashes,1
+44816,43558,Enhancement to tar-task (and maybe zip-task),Ant created zips do not set internal_file_attributes bit 1 appropriately,1
+54620,33126,[PATCH] custom mod_jk availability checks,[PATCH] updated documentation in /src/documentation/content/xdocs/DnI/areatree.xml,0
+1130,5984,Alignment of page-number-citation inside a ToC,"text-align=""end"" does not work correctly when using page-number-citation",1
+40547,1958,[Regression] path reference with path location fails,FTP task is not in 1.4alpha builds,0
+31759,39405,default handler returns output filter apr_status_t value,%>s incorrectly logs status code as 70007,1
+22096,23506,reload through manager webapp fails to redeploy classes/jars,"After recompiling servlet source, 503 error occured",1
+28159,55885,Servlet destroy methods are called in the wrong order,if:set attribute failing on macrodef invocation,0
+57323,48017,Correct display of outdated sessions in sessions count listing in Manager application,LDAP-Authentication fails with section sign inside password,0
+17744,10057,Broken functionality when not rooted under /admin,banner.jsp form should not link to absolute path,1
+16208,16209,No Variable Substitution for non String Properties,No Variable Substitution for non String Properties,1
+41123,31383,Support of OCSP in mod_ssl (rewritten patch from bug #31383),OCSP support,1
+22020,3807,[PATCH] addition of access atribute to <target..> task,target .. access rights,1
+3297,37627,bug in delete task (cascaded),Slow and incomplete dynamic content generation after enabling native connector support,0
+13609,16415,apachectl does not work under Tru64 Unix,apachectl script execution,1
+18147,44455,Using HttpServletResponse.sendRedirect() with a mailto loses the 'to' information,Error when using sendRedirect with a mailto as a redirect url,1
+24364,28765,Javadoc task link attribute should be relative to basedir,javadoc link element with offline=true creates invalid relative referenced,1
+25744,25955,Silent Installation Errors Out in 5.0.16,Java Virtual Machine,1
+38315,38317,OutOfMemoryError : PermGen space,OutOfMemoryError : PermGen space,1
+14009,37888,apr_shutdown shuts down receive-side instead of write-side,access log sampler always encodes url,0
+20184,27012,JkInputStream ignores packets containing less than 5 bytes,two bytes of a request get lost if the request size is 8190,1
+22195,24183,[RFE] [PATCH] Support for Storage Class ID,[PATCH] Added CLSID support for DirectoryNodes,1
+853,55621,https://<mydomain>/secure/j_security_check after successfully loging n,org.apache.log4j.RollingFileAppender Log in rotated file as well as the current file,0
+635,6455,Doesn't support id= attribute in fo:page-sequence,First level PDF Bookmarks does not work,1
+31278,33059,/etc/ant.conf overwrites user's settings of ANT_HOME,ant build fails due to a NoClassDefFoundError exception.,1
+53171,13620,Deadlock under Java 7 / DefaultInstanceManager,Mistake at ChildPerUserId Directive description. and about php+apache2,0
+41198,10215,HSSF: Support for excel cell comments,[RFE] No way to create cell comments with API,1
+15463,54952,StandardManager incorrectly uses getLastAccessedTime,[Fri May 10 17:39:01 2013] [error] proxy: CLUSTER: (balancer://cluster). All workers are in error state,0
+32081,38967,Wrapper scripts require a JDK to be present.,Windows setclasspath.bat still requires the JDK,1
+57262,13578,"Aggregate Report, Aggregate Graph and Summary Report export : headers use keys instead of labels","Fix for JSP disclosure bug for all 4.0-4.0.5, 4.1-4.1.11 releases",0
+18651,18652,2.0.45 fails to build with --enable-deflate,2.0.46 fails to build with --mod_deflate,1
+953,18027,Incorrect hyperlinks area rendering in justified text blocks,width/offset of fo:basic-link area bad when using justify,1
+1238,41466,0 == 1 in opacity:0 of style attribute of rect element,NIO Connector: IllegalArgumentException: You can only write using the application write buffer provided by the handler,0
+19304,20242,MODLDAP_SHMEM_CACHE location,LDAP caching does not work without c:\tmp,1
+40362,40364,Apache won't restart once module is added,Apache won't restart once module is added,1
+42438,7360,Duplicate JSP temp variable declaration when jsp:attribute used in conjunction with custom tags,res-sharing-scope not supported,0
+14302,16821,Jspc can't be used to compile the entire web application,Unable to compile JSP pages with jstl tag libraries.,1
+25917,8501,mod_rewrite should be capable of sending back a HTTP response of 404 (NOT FOUND),TempFileAppender.subAppend(LoggingEvent) attempts to access private attribute of LoggingEvent,0
+43650,40281,[PATCH] PCL Renderer Bug rendered jobs connot be printed on duplex printers,"""Cannot resolve path"" error thrown gratuitously",0
+42702,8656,resource enable ReplaceTokens filter,Add the possibility to specify a URL in the Filter task,1
+46841,46843,ie6.0 download file,ie6.0 download file,1
+38799,36862,<junit> task should work so long as junit.jar present in <classpath> even if not among Ant libs,Make it easier to add JARs to ant,1
+46602,52980,out.of.mem exception when performing batch import of document structure,getAnnotationEntries methods in JavaClass and FieldOrMethod duplicate code,0
+3044,6045,keep-together not functioning,"keep-together.within-page=""always"" not functioning",1
+49902,52695,FcgidMaxProcessesPerClass,mod_fcgid 2.3.7-dev crashes under heavy load,1
+46018,1899,"configure : Error, SSL/TLS libraries were missing or unusable",wrong path in zip-files,0

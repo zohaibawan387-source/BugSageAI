@@ -1,0 +1,19 @@
+{
+  "model_architecture": "Bi-Encoder all-MiniLM-L6-v2 + Lexical Cross-Features + Calibrated GradientBoost Reranker",
+  "test_accuracy": 0.91,
+  "precision": 0.920844327176781,
+  "recall": 0.8925831202046036,
+  "f1_score": 0.9064935064935065,
+  "roc_auc": 0.959738992865138,
+  "confusion_matrix": [
+    [
+      379,
+      30
+    ],
+    [
+      42,
+      349
+    ]
+  ],
+  "threshold": 0.5
+}

@@ -1,0 +1,6 @@
+{
+  "duplicate_threshold": 0.8,
+  "severity_confidence_threshold": 0.5,
+  "active_severity_model": "deberta-v3-small",
+  "use_cross_encoder": true
+}

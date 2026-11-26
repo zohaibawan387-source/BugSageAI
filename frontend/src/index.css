@@ -1,0 +1,461 @@
+@import "tailwindcss";
+
+:root {
+  font-family: Inter, "Segoe UI", sans-serif;
+  color-scheme: light;
+
+  --canvas: #e9ded2;
+  --glass: rgb(255 252 247 / 72%);
+  --ink: #332c27;
+  --muted: #81766d;
+  --accent: #a87c5c;
+  --accent-soft: #efe1d4;
+  --line: rgb(116 91 70 / 16%);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 15% 10%, #f8eee3 0, transparent 42%),
+    radial-gradient(ellipse at 85% 85%, #d9c7b7 0, transparent 45%),
+    var(--canvas);
+  color: var(--ink);
+}
+
+/* Warm translucent surfaces */
+.bg-slate-50,
+.bg-slate-100,
+.dark\:bg-slate-950,
+.dark\:bg-slate-900,
+.bg-white,
+.dark\:bg-slate-800 {
+  background-color: var(--glass) !important;
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+}
+
+.border-slate-200,
+.border-slate-800,
+.dark\:border-slate-800,
+.dark\:border-slate-700 {
+  border-color: var(--line) !important;
+}
+
+.text-slate-900,
+.text-slate-800,
+.text-slate-700,
+.text-slate-600,
+.dark\:text-white,
+.dark\:text-slate-100,
+.dark\:text-slate-200,
+.dark\:text-slate-300 {
+  color: var(--ink) !important;
+}
+
+/* Warm accent in place of indigo */
+.bg-indigo-600,
+.hover\:bg-indigo-700:hover {
+  background-color: var(--accent) !important;
+}
+
+.text-indigo-600,
+.dark\:text-indigo-400 {
+  color: var(--accent) !important;
+}
+
+.bg-indigo-50,
+.dark\:bg-indigo-950 {
+  background-color: var(--accent-soft) !important;
+}
+
+.border-indigo-200,
+.dark\:border-indigo-800 {
+  border-color: rgb(168 124 92 / 30%) !important;
+}
+
+/* Sidebar selection animation */
+.nav-item {
+  position: relative;
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 0.75rem;
+  border: 0;
+  border-radius: 14px;
+  padding: 0.65rem 0.8rem;
+  background: transparent;
+  color: var(--muted);
+  text-align: left;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    transform 220ms ease,
+    background-color 220ms ease,
+    color 220ms ease,
+    box-shadow 220ms ease;
+}
+
+.nav-item:hover,
+.nav-item.is-active {
+  transform: translateX(3px);
+}
+
+.nav-item:hover {
+  background: var(--accent-soft);
+  color: var(--ink);
+}
+
+.nav-item.is-active {
+  background: linear-gradient(135deg, #a87c5c, #c29c7b);
+  color: #fffaf4;
+  box-shadow: 0 8px 22px rgb(105 76 53 / 22%);
+}
+
+.nav-item.is-active::before {
+  position: absolute;
+  top: 20%;
+  left: 0;
+  width: 3px;
+  height: 60%;
+  border-radius: 0 4px 4px 0;
+  background: #f5e9c9;
+  content: "";
+  animation: nav-marker-in 220ms ease both;
+}
+
+.nav-item.is-active svg {
+  color: #fffaf4;
+}
+
+@keyframes nav-marker-in {
+  from {
+    opacity: 0;
+    transform: scaleY(0.35);
+  }
+
+  to {
+    opacity: 1;
+    transform: scaleY(1);
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c9b9aa;
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a99583;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav-item,
+  .nav-item.is-active::before {
+    animation: none;
+    transition: none;
+  }
+}
+
+/* Keep the sticky bar opaque enough that page content cannot show through. */
+.app-header {
+  background-color: rgb(255 252 247 / 98%) !important;
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+}
+
+/* Bring the remaining blue actions into the warm palette. */
+.bg-blue-600,
+.hover\:bg-blue-500:hover {
+  background-color: var(--accent) !important;
+}
+
+.text-blue-600,
+.text-blue-500,
+.dark\:text-blue-400 {
+  color: var(--accent) !important;
+}
+
+.hover\:border-blue-500:hover {
+  border-color: var(--accent) !important;
+}
+
+/* Dashboard banner uses a warm, high-contrast glass treatment. */
+.dashboard-hero {
+  background: linear-gradient(115deg, #6d5140 0%, #91715b 52%, #43372f 100%) !important;
+  border-color: rgb(255 248 239 / 38%) !important;
+  box-shadow: 0 16px 38px rgb(77 56 40 / 18%);
+}
+
+.dashboard-hero h1,
+.dashboard-hero p {
+  color: #fffaf4 !important;
+}
+
+.dashboard-hero .text-blue-300 {
+  color: #f2d7b8 !important;
+}
+
+/* CSV drop area should read as a clear surface, not a gray transparent block. */
+.csv-dropzone {
+  background: #f1e9df !important;
+  border-color: #cbb8a5 !important;
+}
+
+.csv-dropzone:hover {
+  border-color: var(--accent) !important;
+  background: #f8f2eb !important;
+}
+
+.csv-dropzone .bg-blue-50 {
+  background: #e7d8c9 !important;
+}
+
+/* Disabled actions remain clearly disabled while keeping their labels legible. */
+button:disabled {
+  opacity: 0.72 !important;
+  cursor: default !important;
+}
+
+/* Consistent hover and keyboard feedback across enabled buttons. */
+button:not(:disabled) {
+  cursor: pointer;
+  transition:
+    filter 160ms ease,
+    box-shadow 160ms ease,
+    border-color 160ms ease,
+    background-color 160ms ease,
+    color 160ms ease;
+}
+
+button:not(:disabled):hover {
+  filter: brightness(0.96);
+  box-shadow: 0 5px 14px rgb(77 56 40 / 14%);
+}
+
+button:not(:disabled):focus-visible {
+  outline: 3px solid rgb(168 124 92 / 45%);
+  outline-offset: 2px;
+}
+
+/* Disabled filled actions keep a solid, readable label; text actions stay unfilled. */
+.primary-action:disabled {
+  background: #e4d8cb !important;
+  color: #66584c !important;
+  box-shadow: none !important;
+  opacity: 1 !important;
+}
+
+.text-action:disabled {
+  background: transparent !important;
+  color: #897d72 !important;
+  box-shadow: none !important;
+  opacity: 1 !important;
+}
+
+/* Replace the low-contrast amber warning with a readable warm notice. */
+.feedback-notice {
+  background: #f3e7d5 !important;
+  border-color: #d7b98f !important;
+}
+
+.feedback-notice > div {
+  color: #4f3928 !important;
+}
+
+.feedback-notice svg {
+  color: #986332 !important;
+}
+
+/* Match export status with the other readable status chips. */
+.export-chip {
+  background: #e5efe7 !important;
+  border-color: #a9c3ae !important;
+  color: #285b3a !important;
+}
+
+.export-chip svg {
+  color: #34734a !important;
+}
+
+/* Brand lockup inspired by the supplied shield logo reference. */
+.brand-lockup {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.brand-lockup__art {
+  display: block;
+  width: min(100%, 190px);
+  max-height: 158px;
+  object-fit: contain;
+}
+
+.brand-lockup--sidebar {
+  min-height: 158px;
+  justify-content: center;
+  gap: 0.15rem;
+}
+
+.brand-lockup--login {
+  margin-bottom: 2rem;
+}
+
+.brand-lockup--login .brand-lockup__art {
+  width: min(100%, 360px);
+  max-height: 290px;
+}
+
+.login-screen {
+  background:
+    radial-gradient(ellipse at 20% 15%, #f8eee3 0, transparent 44%),
+    radial-gradient(ellipse at 85% 85%, #d9c7b7 0, transparent 45%),
+    #e9ded2;
+}
+
+.login-card {
+  border: 1px solid rgb(116 91 70 / 18%);
+  background: rgb(255 252 247 / 94%);
+  box-shadow: 0 24px 70px rgb(77 56 40 / 18%);
+  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
+}
+
+.login-card .text-white,
+.login-card .text-slate-200,
+.login-card .text-slate-300 {
+  color: #332c27 !important;
+}
+
+.login-card .text-slate-400 {
+  color: #75695f !important;
+}
+
+.login-card input,
+.login-card select {
+  border-color: #ddd1c4 !important;
+  background: #fbf8f3 !important;
+  color: #332c27 !important;
+}
+
+.login-card input::placeholder {
+  color: #897d72 !important;
+}
+
+/* Consistent warm hover treatment for report actions and interactive rows. */
+.export-action {
+  background: #a87c5c !important;
+  color: #fffaf4 !important;
+  box-shadow: 0 4px 10px rgb(105 76 53 / 14%) !important;
+  transition: background-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
+
+.export-action:hover {
+  background: #8f684d !important;
+  box-shadow: 0 7px 16px rgb(105 76 53 / 22%) !important;
+  transform: translateY(-1px);
+}
+
+.export-action:focus-visible {
+  outline: 3px solid #d4ae8c;
+  outline-offset: 3px;
+}
+
+tbody tr:hover {
+  background-color: #f3e8dc !important;
+}
+
+/* Bug Management severity and status pills use solid, readable warm-tinted fills. */
+.severity-badge,
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 22px;
+  border: 1px solid transparent !important;
+  background-image: none !important;
+}
+
+.severity-blocker { background: #f7e1df !important; border-color: #dfaaa5 !important; color: #8c302b !important; }
+.severity-critical { background: #f8e8e4 !important; border-color: #e5b8ad !important; color: #943f32 !important; }
+.severity-major { background: #fbefdf !important; border-color: #e5c49a !important; color: #875019 !important; }
+.severity-normal { background: #e7eff6 !important; border-color: #b8cad9 !important; color: #315b7c !important; }
+.severity-minor { background: #eeece8 !important; border-color: #d5d0c8 !important; color: #625d55 !important; }
+.severity-trivial { background: #f1efec !important; border-color: #d9d5cf !important; color: #706a62 !important; }
+
+.status-new { background: #e7eff6 !important; border-color: #b8cad9 !important; color: #315b7c !important; }
+.status-assigned { background: #efedf6 !important; border-color: #cdc6df !important; color: #5e557e !important; }
+.status-in_progress { background: #f8efdc !important; border-color: #e3d0a7 !important; color: #80601f !important; }
+.status-resolved,
+.status-closed { background: #e5efe7 !important; border-color: #a9c3ae !important; color: #285b3a !important; }
+
+/* Make the AI Doctor status badge opaque and legible. */
+.doctor-status {
+  background: #e5efe7 !important;
+  border-color: #a9c3ae !important;
+  color: #285b3a !important;
+}
+
+.doctor-status svg {
+  color: #34734a !important;
+}
+/* Make translucent panels readable while retaining the glass effect */
+.bg-white,
+.dark\:bg-slate-800 {
+  background-color: rgb(255 252 247 / 92%) !important;
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+}
+
+/* Improve secondary and sidebar text contrast */
+.text-slate-400,
+.text-slate-500,
+.dark\:text-slate-400,
+.dark\:text-slate-500 {
+  color: #6b5f55 !important;
+}
+
+.nav-item:not(.is-active) {
+  color: #51473f !important;
+}
+
+/* Keep the system health area blended with the warm theme */
+.health-footer {
+  background: #173b70 !important;
+  border-color: #244b80 !important;
+}
+
+.health-footer .text-slate-400 {
+  color: #c7d7ee !important;
+}
+
+.health-footer .text-emerald-600,
+.health-footer .dark\:text-emerald-400 {
+  color: #75e0aa !important;
+}
+
+/* Give green status labels a readable, softly tinted background */
+.dataset-chip,
+.benchmark-chip {
+  background: #e5efe7 !important;
+  border-color: #a9c3ae !important;
+  color: #285b3a !important;
+}
+
+.dataset-chip svg,
+.benchmark-chip svg {
+  color: #34734a !important;
+}

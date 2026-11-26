@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">BugSage AI</title>
+  <desc id="desc">Black circuit bug under a cyan magnifying glass, above the BugSage AI wordmark.</desc>
+  <g stroke="#252525" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M217 58c-13-15-29-19-46-18m92 18c13-15 29-19 46-18M205 75l-28-5m98 5 28-5M197 96h-32m120 0h32M204 120l-29 12m92-12 29 12M218 143l-18 26m54-26 18 26"/>
+    <path d="M231 57c-10-13-12-28-7-42m25 42c13-12 20-28 18-44"/>
+    <path d="M221 83c-12 6-20 18-20 33 0 19 14 34 32 39m31-72c12 6 20 18 20 33 0 19-14 34-32 39"/>
+    <path d="M229 153v19m22-19v19"/>
+  </g>
+  <path d="M237 73c-17 5-29 20-29 39 0 21 14 38 34 43 20-5 34-22 34-43 0-19-12-34-29-39l-5 12-5-12Z" fill="#272727"/>
+  <path d="M225 106 214 119l13-1-8 12 15-11 5-15-14 2Zm29-1 14 12-13-1 8 12-15-11-5-15 14 3Z" fill="#F8FAFC"/>
+  <path d="M234 132h16l-8 11-8-11Z" fill="#252525"/>
+  <path d="M253 92 270 75" stroke="#252525" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="270" cy="75" r="4" fill="#F8FAFC" stroke="#252525" stroke-width="3"/>
+  <circle cx="277" cy="106" r="32" stroke="#12BFD0" stroke-width="7"/>
+  <path d="m300 129 24 24" stroke="#12BFD0" stroke-width="8" stroke-linecap="round"/>
+  <text x="240" y="218" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="48" font-weight="750" letter-spacing="-2.2" fill="#183665">BugSage <tspan fill="#13B9CA">AI</tspan></text>
+  <text x="240" y="247" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="500" letter-spacing="2" fill="#68727E">INTELLIGENT BUG TRIAGE ASSISTANT</text>
+</svg>

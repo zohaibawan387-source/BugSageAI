@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="shield" x1="10" y1="50" x2="54" y2="10" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#173B70"/>
+      <stop offset="1" stop-color="#20C6D6"/>
+    </linearGradient>
+    <linearGradient id="owl" x1="19" y1="48" x2="47" y2="20" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#173B70"/>
+      <stop offset="1" stop-color="#13BFD0"/>
+    </linearGradient>
+  </defs>
+  <path d="M32 3.5 55 12v17.2c0 14.2-9.1 24.7-23 31.3C18.1 53.9 9 43.4 9 29.2V12L32 3.5Z" fill="#F8FCFD" stroke="url(#shield)" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M18.5 22.5c5.1.1 9.2 2.4 13.5 6 4.3-3.6 8.4-5.9 13.5-6l-2.7 15.2c-1.5 6.1-5.5 10.5-10.8 13.4-5.3-2.9-9.3-7.3-10.8-13.4l-2.7-15.2Z" fill="url(#owl)"/>
+  <path d="M23 32.2c2.8-2.8 6.3-2.8 9 0-2.7 3.3-6.2 3.3-9 0Zm18 0c-2.8-2.8-6.3-2.8-9 0 2.7 3.3 6.2 3.3 9 0Z" fill="#F8FCFD"/>
+  <circle cx="27.5" cy="32" r="1.65" fill="#173B70"/>
+  <circle cx="36.5" cy="32" r="1.65" fill="#173B70"/>
+  <path d="m32 35.3-3.1 4h6.2l-3.1-4Z" fill="#20C6D6"/>
+  <path d="M32 13v6m-6-4v5m12-5v5" stroke="#20C6D6" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="32" cy="12" r="1.7" fill="#20C6D6"/>
+  <circle cx="26" cy="14" r="1.4" fill="#20C6D6"/>
+  <circle cx="38" cy="14" r="1.4" fill="#20C6D6"/>
+  <path d="M22 41.5 32 47l10-5.5" stroke="#F8FCFD" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
